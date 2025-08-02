@@ -1,0 +1,355 @@
+{
+    "how-can-we-help":{
+        "LoanName": {
+            "question": "What are you looking for?",
+            "value": "",
+            "options": [
+            "Home Loan",
+            "Plot Loan",
+            "Loan Against Property",
+            "Business Loan",
+            "Professional Loan",
+            "Personal Loan"
+            ]
+        },
+        "LoanType": {
+            "question": "What type of loan are you planning to avail?",
+            "value": "",
+            "options": [
+            "New Loan",
+            "Balance Transfer With Top-up",
+            "Balance Transfer Only",
+            "Balance Transfer"
+            ]
+        },
+  
+        "unSecureLoanType": {
+            "question": "What type of Unsecured Loan would you like to avail?",
+            "value": "",
+            "options": [
+            "Business Loan",
+            "Personal Loan",
+            "Professional Loan",
+            "Drop-line OverDraft (DOD)"
+            ]
+        },
+        "existingLoan": {
+            "question": "Do you have any existing obligations?",
+            "value": "",
+            "options": [
+            "Yes, in the form of loans",
+            "No, I don’t have any"
+            ]
+        }
+    },
+    "selection":{
+        "payslips": {
+            "question": "If payslips are available for the last 6 months?",
+            "value": "",
+            "options": [
+            "Yes",
+            "No"
+            ]
+        },
+        "Form16Available": {
+            "question": "If latest Form-16 is available?",
+            "value": "",
+            "options": [
+            "Yes",
+            "No"
+            ]
+        },
+        "ITRAvailable": {
+            "question": "Have you filed Income Tax Returns (ITRs) for the last 3 financial years?",
+            "value": "",
+            "options": [
+            "Yes",
+            "No"
+            ]
+        },
+        "haveCurrentAccount": {
+            "question": "Do you have Current, OD, or CC accounts in any bank with a total active history of 3 years or more?",
+            "value": "",
+            "options": [
+            "Yes",
+            "No"
+            ]
+        },
+        "gstRegistration": {
+            "question": "Is the GST registration with the current account three years old?",
+            "value": "",
+            "options": [
+            "Yes",
+            "No"
+            ]
+        },
+        "gstNumber": {
+            "question": "Please enter your GST Number?",
+            "value": "",
+            "options": "Text input for GST Number"
+        },
+        "ApplicantIsNRI": {
+            "question": "If applicant or any of the co-applicants is NRI?",
+            "value": "",
+            "options": [
+            "Yes",
+            "No"
+            ]
+        }
+    },
+    "residence-location":{
+            "residenceStateName": {
+                "question": "State Name",
+                "value": "",
+                "options": []
+            },
+            "residenceCityName": {
+                "question": "City Name",
+                "value": "",
+                "options": []
+            },
+            "addressSameOrNot": {
+                "question": "Is your GST registered address the same as your actual business address?",
+                "value": "",
+                "options": [
+                "Yes",
+                "No"
+                ]
+            },
+            "businessStateName": {
+                "question": "State Name (Business Location)",
+                "value": "",
+                "options": []
+            },
+            "businessCityName": {
+                "question": "City Name (Business Location)",
+                "value": "",
+                "options": []
+            },
+            "salariedBankName": {
+                "question": "Please select the bank associated with your active salary account.",
+                "value": "",
+                "options": []
+            },
+            "banksOfCurrentAccount": {
+                "question": "Which of these banks have you used for a Current Account, Overdraft (OD), or Cash Credit (CC)?",
+                "value": [],
+                "options":[]
+            }
+    },
+    "tell-us-who-is-applying":{
+        "tellUsApplying": {
+            "question": "Who is applying for the loan?",
+            "value": "",
+            "options": [
+            "Sole-Proprietorship",
+            "Company (Non-individual entity)"
+            ]
+        },
+        "businessType": {
+            "question": "What is the type of your business?",
+            "value": "",
+            "options": [
+            "Manufacturing",
+            "Service industry",
+            "Retail",
+            "Trading"
+            ]
+        },
+        "typeOfCompany": {
+            "question": "What type of company is it?",
+            "value": "",
+            "options": [
+            "select company name",
+            "One Person Company (OPC)",
+            "Partnership firm",
+            "Limited Liability Partnership (LLP)",
+            "Private Limited Company (Pvt. Ltd.)"
+            ]
+        },
+        "companyContinuouslyProfit": {
+            "question": "Is the company continuously in profit for the last 3 financial years?",
+            "value": "",
+            "options": [
+            "Yes",
+            "No"
+            ]
+        },
+        "dipInProfit": {
+            "question": "I understand that due to the dip in profit, only NBFC banks may approve the loan, and I would like to proceed.",
+            "value": false,
+            "options": "Checkbox input"
+        },
+        "numberOfDirectorOrApplicant": {
+            "question": "How many directors/partners are in the company?",
+            "value": "",
+            "options": "Number input for directors/partners"
+        }
+    },
+    "loan-requirement":{
+        "mortgageYear": {
+            "question": "How long would you like the loan term to be?",
+            "value": "",
+            "options": []
+        },
+        "SpecificLoanRequirement": {
+            "question": "Do you have a specific loan amount in mind?",
+            "value": "",
+            "options": [
+            "Yes",
+            "No"
+            ]
+        },
+        "RequiredLoanAmount": {
+            "question": "Please specify your desired loan amount, you can enter up to LoanAmount",
+            "value": "",
+            "inputType": ""
+        }
+    },
+    "loan-requirement-dept":{
+        "mortgageYear": {
+            "question": "How long would you like the loan term to be?",
+            "value": "",
+            "options": "Select input for loan tenure (1 to TenureOptions years)"
+        },
+        "LoanActivity": {
+            "question": "Would you like to apply for additional funding (Top-up)?",
+            "value": "",
+            "options": [
+            "Yes",
+            "No"
+            ]
+        },
+        "topUpAmount": {
+            "question": "Please specify your desired top-up amount, you can enter up to {highestPossibleLoanAmount}",
+            "value": "",
+            "options": "Number input for top-up amount"
+        }
+    },
+    
+    "allApplicantDetails":{
+        "title": {
+        "question": "What is your title?",
+        "value":"Mr.",
+        "options":  ["Mr.", "Mrs.", "Miss"]
+        },
+        "fullNameOfApplicant":{
+            "value":"mk",
+            "inputType":""
+        },
+        "TypeOfResidence": {
+            "question": "Type of residence of the applicant",
+            "value": "",
+            "options":[]
+        },
+        "selectedAge": {
+            "question": "What is your age?",
+            "value": "",
+            "inputType":""
+        },
+        "EmploymentType": {
+            "question": "What is your employment status?",
+            "value": "",
+            "options": ["Employed(Government)", "Employed(Private)", "Self-employed(Professional)", "Self-employed(Businessman)"]
+        },
+        "OfficePremises": {
+            "question": "What is the type of office premises for your business?",
+            "value": "string",
+            "options": ["Owned", "Rented", "Other"]
+        },
+        "netProfitArray": {
+            "question": "What were the Net Profits for the last three financial years?",
+            "value": [],
+            "options":[]
+        },
+        "depreciationArray": {
+            "question": " What's the sum of Depreciation and Interest on Loans as per profit-loss statement",
+            "value": [],
+            "options":[]
+        },
+        "professionType": {
+            "question": "What is your profession type?",
+            "value": "",
+            "options": ["Lawyer", "Chartered Accountant", "MBBS Doctor", "Architect"]
+        },
+        "grossReceiptsArray": {
+            "question": "What were the Gross Receipts in the last three financial years?",
+            "value": [],
+            "options":[]
+        },
+        "netProfit": {
+            "question": "What were the Net Profits for the last three financial years?",
+            "value": [],
+            "inputType":[]
+        },
+        "creditScore": {
+            "question": "What is your CIBIL score range?",
+            "value": "",
+            "options": ["No CIBIL", "650-699", "700-729", "730-749", "750-779", "780-799", "more than 800"]
+        },
+        "TypeOfYourCompany": {
+            "question": "What is the type of your company?",
+            "value": "",
+            "options": ["Private Limited", "Public Limited", "Partnership", "Other"]
+        },
+        "NumberOfEmployees": {
+            "question": "How many employees does your company have?",
+            "value": "",
+            "inputType":""
+        
+        },
+        "PFdeducted": {
+        "question": "Is Provident Fund deducted for employees?",
+        "value": "",
+        "options": ["Yes", "No"]
+        },
+       
+        "totalGrossIncome": {
+            "question": "Total Gross income",
+            "value": "",
+            "inputType":""
+        },
+        
+        "monthlyIncome": {
+            "question": "Total net income",
+            "value": "",
+            "inputType":""
+        },
+        "monthlyOtherIncome": {
+            "question": "What is your additional monthly income?",
+            "value": "",
+            "inputType":""
+        },
+        "dateOfIncorporation": {
+            "question": "What is the date of incorporation of your company?",
+            "value": "",
+            "inputType":""
+        },
+        "annualNetProfit": {
+            "question": "What is the annual net profit of your company for the specified year?",
+            "type": "number"
+        },
+        "annualTurnOver": {
+            "question": "What is the annual turnover (depreciation + interest) of your company for the specified year?",
+            "value": "",
+            "inputType":""
+        },
+        "companyCreditScore": {
+            "question": "What is your company's CIBIL score range?",
+            "value": "",
+            "options": ["No CIBIL", "650-699", "700-729", "730-749", "750-779", "780-799", "more than 800"]
+            },
+        "totalEMIs":{
+            "question": "You currently have existing obligations  of loans",
+            "value": "",
+            "inputType":""
+        },
+        "totalLimit":{
+            "question": "You currently have existing credit limits, or Dropline OD, OD limit, CC limit",
+              "value": "",
+            "inputType":""
+        }
+    }
+    
+  
+}

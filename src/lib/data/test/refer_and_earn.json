@@ -1,0 +1,50 @@
+{
+  "title": "Refer & Get Rewarded!",
+  "intro": "Join our exciting Refer and Earn program and get rewarded for sharing the benefits of our financial services! Simply invite your friends and family using your unique referral link, and earn exclusive rewards.",
+  "rewardText": "Refer to your friend & get ₹5000",
+  "cta": "Generate Referral Link",
+  "howItWorks": [
+    {
+      "step": "Get Your Unique Referral Link",
+      "description": "Sign up for our Refer & Earn program and receive a personalized referral link to share."
+    },
+    {
+      "step": "Share with Your Network",
+      "description": "Invite friends and family by sharing your link via WhatsApp, social media, or email."
+    },
+    {
+      "step": "Friend’s Loan Gets Approved",
+      "description": "When your referred friend applies for a loan and it gets successfully disbursed, your referral is confirmed."
+    },
+    {
+      "step": "Earn ₹5000 Reward",
+      "description": "For every successful referral, you receive ₹5000 directly in your account—no limits, no hassle!"
+    }
+  ],
+  "keyBenefits": {
+    "forYou": [
+      "Offer greater value to your customers by connecting them with trusted loan options.",
+      "Refer your customers to India’s most comprehensive loan comparison platform, trusted by over 50 financial institutions.",
+      "Receive payment for successfully funded and eligible referrals."
+    ],
+    "forReferee": [
+      "We understand customer needs, ensuring tailored loan solutions for every situation.",
+      "Empower customers to make informed choices with expert guidance throughout their home buying and loan journey.",
+      "Specialists partner with customers at every step, offering clarity and confidence in every decision."
+    ]
+  },
+  "digitalDSAAdvantage": {
+    "Expertise": [
+      "Simplified Property Buying: We guide customers seamlessly through finding, purchasing, and managing their home or investment property.",
+      "Tailored Insights: Receive complimentary, customized property reports aligned to specific market preferences.",
+      "Smart Tools: Leverage the Home Hub and user-friendly calculators to explore market trends and make well-informed purchasing decisions."
+    ],
+    "Convenience": [
+      "Flexible Support: Get your questions answered in person, via video conferencing, phone calls, or at a location that fits your schedule.",
+      "24/7 Loan Management: Manage loans anytime through our websupport services."
+    ],
+    "Value": [
+      "Tailored Loan Choices: Compare a wide range of products and rates to find solutions that best suit your financial needs."
+    ]
+  }
+}

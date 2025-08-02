@@ -1,0 +1,25 @@
+{
+  "title": "Reimagining Your Financial Future",
+  "originStory": {
+    "heading": "Where it all began",
+    "content": "Prashant and Nishant Bajpai, two determined brothers, turned a frustrating experience into a groundbreaking venture. At the beginning of 2023, they faced the red tape and confusion of loan applications. This sparked a revolutionary idea: Digital DSA. The Bajpai brothers envisioned a platform to simplify loans and make financial education engaging. With this mission, they created Digital DSA, aiming to empower every Indian with straightforward, accessible loans and enjoyable financial learning. Digital DSA is more than a financial service; it’s a movement rewriting finance rules. Prashant and Nishant believe borrowing should be easy and financial education fun. They aim to break down barriers making loans seem intimidating. Digital DSA’s user-friendly platform guides users through loan applications with clarity. Using cutting-edge technology, they developed a seamless, transparent system that simplifies securing loans. Their mission extends to financial literacy, ensuring informed financial decisions. Explore Digital DSA, where innovation meets accessibility, and your financial and loan aspirations are within reach."
+  },
+  "leaders": [
+    {
+      "name": "Prashant Bajpai",
+      "role": "Founder",
+      "bio": "Introducing Prashant Bajpai – the engineering wizard and founder of Digital DSA! With a B.Tech. in Mechanical Engineering and over 20 years of experience in R & D, Prashant is our go-to tech genius. He’s the mastermind behind the scenes, ensuring our platform runs like a dream. With his talent for tackling complex problems and his flair for leadership, Prashant ensures that Digital DSA runs smoothly and is a delight to use."
+    },
+    {
+      "name": "Nishant Bajpai",
+      "role": "Co-founder",
+      "bio": "Meet Nishant Bajpai – the financial superhero and our other co-founder! Armed with a B.Tech. in Information Technology and an MBA, Nishant’s 15 years of expertise in banking and finance are truly unmatched. He’s the guy who demystifies the complexities of loan products, bank loan processes, document requirements, and financial jargon. Nishant turns complex financial data into straightforward solutions and keeps the loan process smooth and simple. His mission is to make finance feel less like a chore and more like a breeze."
+    }
+  ],
+  "coreValues": {
+    "vision": "To revolutionize the loan and financial services industry by making borrowing simple, transparent, and hassle-free for every individual.",
+    "mission": "To empower customers with innovative financial tools, unbiased loan comparisons, and expert guidance—ensuring they make informed decisions with zero spam, zero hidden charges, and maximum savings.",
+    "values": "Transparency in financial solutions, customer empowerment through smart tools, and continuous innovation for a seamless experience."
+  },
+  "policiesLink": "https://digitaldsa.com/policies"
+}

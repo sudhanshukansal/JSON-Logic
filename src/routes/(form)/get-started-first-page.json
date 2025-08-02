@@ -1,0 +1,650 @@
+{
+  "formName": "Get Started - First Page",
+  "pageTitle": "Let's Rock!",
+  "pageSubtitle": "What are you looking for?",
+  "pageDescription": "Get started by letting us know a little bit about what you need",
+  "steps": [
+    {
+      "stepId": "loan_selection",
+      "stepTitle": "Loan Type Selection",
+      "questions": [
+        {
+          "id": "q1_loan_type",
+          "question": "Select your loan type",
+          "type": "Radio",
+          "fieldName": "LoanName",
+          "required": true,
+          "options": [
+            {
+              "value": "Home Loan",
+              "label": "Home Loan",
+              "groupId": "HomeLoan",
+              "onSelect": {
+                "setField": "typeOfROI",
+                "value": "(HL/Construction/Plot+Construction/Plot)",
+                "clearData": true
+              }
+            },
+            {
+              "value": "Plot Loan",
+              "label": "Plot Loan",
+              "groupId": "PlotLoan",
+              "onSelect": {
+                "setField": "typeOfROI",
+                "value": "(HL/Construction/Plot+Construction/Plot)",
+                "clearData": true
+              }
+            },
+            {
+              "value": "Loan Against Property",
+              "label": "Loan Against Property",
+              "groupId": "LoanAgainstProperty",
+              "onSelect": {
+                "setField": "typeOfROI",
+                "value": "LAP",
+                "clearData": true,
+                "showSubSection": "lap_type_selection"
+              }
+            },
+            {
+              "value": "Business Loan",
+              "label": "Business Loan",
+              "groupId": "BusinessLoan",
+              "onSelect": {
+                "setField": "typeOfROI",
+                "value": "Business Loan",
+                "clearData": true,
+                "showSubSection": "unsecured_loan_selection"
+              }
+            },
+            {
+              "value": "Professional Loan",
+              "label": "Professional Loan",
+              "groupId": "ProfessionalLoan",
+              "onSelect": {
+                "setField": "typeOfROI",
+                "value": "Professional Loan",
+                "clearData": true,
+                "showSubSection": "unsecured_loan_selection"
+              }
+            },
+            {
+              "value": "Personal Loan",
+              "label": "Personal Loan",
+              "groupId": "PersonalLoan",
+              "onSelect": {
+                "setField": "typeOfROI",
+                "value": "Personal Loan",
+                "clearData": true,
+                "showSubSection": "unsecured_loan_selection"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stepId": "lap_type_selection",
+      "stepTitle": "LAP Type Selection",
+      "showWhen": {
+        "and": [
+          { "==": [{ var: "LoanName" }, "Loan Against Property"] }
+        ]
+      },
+      "questions": [
+        {
+          "id": "q2_lap_type",
+          "question": "Please choose one",
+          "description": "The maximum tenure for LAP is 15 years, and for DOD, it is 10 years.",
+          "type": "Radio",
+          "fieldName": "LAPType",
+          "required": true,
+          "options": [
+            {
+              "value": "LAP",
+              "label": "LAP",
+              "groupId": "LAPType",
+              "onSelect": {
+                "setField": "ProductType",
+                "value": "LAP"
+              }
+            },
+            {
+              "value": "Drop-line OverDraft (DOD)",
+              "label": "Drop-line OverDraft (DOD)",
+              "groupId": "Drop-lineOverDraft",
+              "onSelect": {
+                "setField": "ProductType",
+                "value": "DOD"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stepId": "unsecured_loan_selection",
+      "stepTitle": "Unsecured Loan Selection",
+      "showWhen": {
+        "in": [
+          { var: "LoanName" },
+          ["Business Loan", "Personal Loan", "Professional Loan"]
+        ]
+      },
+      "questions": [
+        {
+          "id": "q2_unsecured_type",
+          "question": "Available unsecured loan options",
+          "description": "Choose the type of unsecured loan that best suits your needs",
+          "type": "Radio",
+          "fieldName": "unSecureLoanType",
+          "required": true,
+          "options": [
+            {
+              "value": "Business Loan",
+              "label": "Business Loan",
+              "groupId": "UnSecureLoan",
+              "showWhen": {
+                "==": [{ var: "LoanName" }, "Business Loan"]
+              },
+              "onSelect": {
+                "setField": "typeOfROI",
+                "value": "Business Loan"
+              }
+            },
+            {
+              "value": "Personal Loan",
+              "label": "Personal Loan",
+              "groupId": "UnSecureLoan",
+              "showWhen": {
+                "==": [{ var: "LoanName" }, "Personal Loan"]
+              },
+              "onSelect": {
+                "setField": "typeOfROI",
+                "value": "Personal Loan"
+              }
+            },
+            {
+              "value": "Professional Loan",
+              "label": "Professional Loan",
+              "groupId": "UnSecureLoan",
+              "showWhen": {
+                "==": [{ var: "LoanName" }, "Professional Loan"]
+              },
+              "onSelect": {
+                "setField": "typeOfROI",
+                "value": "Professional Loan"
+              }
+            },
+            {
+              "value": "Drop-line OverDraft (DOD)",
+              "label": "Drop-line OverDraft (DOD)",
+              "groupId": "unSecureLoanDOD",
+              "onSelect": {
+                "setField": "typeOfROI",
+                "value": "DOD"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stepId": "loan_plan_selection",
+      "stepTitle": "Loan Plan Selection",
+      "showWhen": {
+        "or": [
+          { "==": [{ var: "LoanName" }, "Home Loan"] },
+          {
+            "and": [
+              { "==": [{ var: "LoanName" }, "Loan Against Property"] },
+              { "!=": [{ var: "LAPType" }, null] }
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "q3_loan_plan",
+          "question": "Type of loan plan",
+          "description": "It will help us to identify your requirements, specifically",
+          "type": "Radio",
+          "fieldName": "LoanType",
+          "required": true,
+          "options": [
+            {
+              "value": "New Loan",
+              "label": "New Loan",
+              "groupId": "NewLoan",
+              "onSelect": {
+                "clearFields": [
+                  "ApplicantIsNRI",
+                  "asPerMap",
+                  "approvedByAuthority",
+                  "propertyIdentified",
+                  "propertyCityName",
+                  "cityOptions",
+                  "sixMonthsPassedAfterRegistry",
+                  "ifPropertyRegistered",
+                  "numberOfDirectorOrApplicant",
+                  "propertyStateName",
+                  "purchaseType",
+                  "dipInProfit",
+                  "incomeTaxAvailableOneFinancialYear",
+                  "companyContinuouslyProfit",
+                  "propertyType",
+                  "approvedBankForSelectedByUser",
+                  "existingLoan",
+                  "secureLoanType"
+                ]
+              }
+            },
+            {
+              "value": "Balance Transfer With Top-up",
+              "label": "Balance Transfer With Top-up",
+              "groupId": "BalanceTransferWithTop-Up",
+              "onSelect": {
+                "setField": "PropertyStage",
+                "value": "Ready To Move",
+                "setField": "propertyIdentified",
+                "value": "Yes",
+                "clearFields": [
+                  "ApplicantIsNRI",
+                  "asPerMap",
+                  "approvedByAuthority",
+                  "propertyCityName",
+                  "cityOptions",
+                  "sixMonthsPassedAfterRegistry",
+                  "ifPropertyRegistered",
+                  "numberOfDirectorOrApplicant",
+                  "propertyStateName",
+                  "purchaseType",
+                  "dipInProfit",
+                  "incomeTaxAvailableOneFinancialYear",
+                  "companyContinuouslyProfit",
+                  "propertyType",
+                  "approvedBankForSelectedByUser",
+                  "existingLoan",
+                  "secureLoanType"
+                ]
+              }
+            },
+            {
+              "value": "Balance Transfer Only",
+              "label": "Balance Transfer Only",
+              "groupId": "BalanceTransfer",
+              "showWhen": {
+                "!=": [{ var: "LAPType" }, "Drop-line OverDraft (DOD)"]
+              },
+              "onSelect": {
+                "setField": "propertyIdentified",
+                "value": "Yes",
+                "clearFields": [
+                  "ApplicantIsNRI",
+                  "asPerMap",
+                  "approvedByAuthority",
+                  "propertyCityName",
+                  "cityOptions",
+                  "sixMonthsPassedAfterRegistry",
+                  "ifPropertyRegistered",
+                  "numberOfDirectorOrApplicant",
+                  "purchaseType",
+                  "propertyStateName",
+                  "dipInProfit",
+                  "incomeTaxAvailableOneFinancialYear",
+                  "companyContinuouslyProfit",
+                  "propertyType",
+                  "approvedBankForSelectedByUser",
+                  "existingLoan",
+                  "secureLoanType"
+                ]
+              }
+            },
+            {
+              "value": "Top-up Only",
+              "label": "Top-up Only",
+              "groupId": "Top-UpOnly",
+              "showWhen": {
+                "!=": [{ var: "LAPType" }, "Drop-line OverDraft (DOD)"]
+              },
+              "onSelect": {
+                "setField": "PropertyStage",
+                "value": "Ready To Move",
+                "setField": "propertyIdentified",
+                "value": "Yes",
+                "clearFields": [
+                  "ApplicantIsNRI",
+                  "asPerMap",
+                  "approvedByAuthority",
+                  "propertyCityName",
+                  "cityOptions",
+                  "sixMonthsPassedAfterRegistry",
+                  "ifPropertyRegistered",
+                  "numberOfDirectorOrApplicant",
+                  "purchaseType",
+                  "propertyStateName",
+                  "dipInProfit",
+                  "incomeTaxAvailableOneFinancialYear",
+                  "companyContinuouslyProfit",
+                  "propertyType",
+                  "approvedBankForSelectedByUser",
+                  "existingLoan",
+                  "secureLoanType"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stepId": "plot_loan_selection",
+      "stepTitle": "Plot Loan Selection",
+      "showWhen": {
+        "==": [{ var: "LoanName" }, "Plot Loan"]
+      },
+      "questions": [
+        {
+          "id": "q3_plot_loan_activity",
+          "question": "Type of loan plan",
+          "description": "It will help us to identify your requirements, specifically",
+          "type": "Radio",
+          "fieldName": "PlotLoanActivity",
+          "required": true,
+          "options": [
+            {
+              "value": "New Loan",
+              "label": "New Loan",
+              "groupId": "PlotLoanActivityNew",
+              "onSelect": {
+                "clearFields": [
+                  "propertyType",
+                  "LoanType",
+                  "ApplicantIsNRI",
+                  "asPerMap",
+                  "approvedByAuthority",
+                  "approvedBankForSelectedByUser"
+                ]
+              }
+            },
+            {
+              "value": "Balance Transfer",
+              "label": "Balance Transfer",
+              "groupId": "PlotLoanActivityBt",
+              "onSelect": {
+                "setField": "LoanType",
+                "value": "Plot + Construction Loan",
+                "clearFields": [
+                  "propertyType",
+                  "ApplicantIsNRI",
+                  "asPerMap",
+                  "approvedByAuthority",
+                  "approvedBankForSelectedByUser"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stepId": "plot_sub_category",
+      "stepTitle": "Plot Loan Sub-category",
+      "showWhen": {
+        "and": [
+          { "==": [{ var: "LoanName" }, "Plot Loan"] },
+          { "==": [{ var: "PlotLoanActivity" }, "New Loan"] }
+        ]
+      },
+      "questions": [
+        {
+          "id": "q4_plot_sub_category",
+          "question": "Please select any one sub-category under Plot Loan",
+          "description": "Selecting the correct sub-category for plot loans is essential to avoid confusion in documentation, approval processes, and getting the best interest rates. The right option can simplify these aspects significantly.",
+          "type": "Radio",
+          "fieldName": "LoanType",
+          "required": true,
+          "options": [
+            {
+              "value": "Plot Loan Only",
+              "label": "Plot Loan Only",
+              "groupId": "NewPlotLoan",
+              "onSelect": {
+                "clearFields": [
+                  "anyLoanIsActive",
+                  "runningLoan",
+                  "constructionLoanUnderstanding",
+                  "plotOnLoan",
+                  "constructionOnLoan",
+                  "ApplicantIsNRI",
+                  "asPerMap",
+                  "approvedByAuthority",
+                  "approvedBankForSelectedByUser"
+                ]
+              }
+            },
+            {
+              "value": "Plot + Construction Loan",
+              "label": "Plot + Construction Loan",
+              "groupId": "PlotAndConstructionLoan",
+              "onSelect": {
+                "clearFields": [
+                  "anyLoanIsActive",
+                  "runningLoan",
+                  "constructionLoanUnderstanding",
+                  "plotOnLoan",
+                  "constructionOnLoan",
+                  "ApplicantIsNRI",
+                  "asPerMap",
+                  "approvedByAuthority",
+                  "approvedBankForSelectedByUser"
+                ]
+              }
+            },
+            {
+              "value": "Plot + Equity Loan",
+              "label": "Plot + Equity Loan",
+              "groupId": "PlotAndEquityLoan",
+              "onSelect": {
+                "clearFields": [
+                  "constructionLoanUnderstanding",
+                  "plotOnLoan",
+                  "constructionOnLoan",
+                  "anyLoanIsActive",
+                  "runningLoan",
+                  "ApplicantIsNRI",
+                  "asPerMap",
+                  "approvedByAuthority",
+                  "approvedBankForSelectedByUser"
+                ]
+              }
+            },
+            {
+              "value": "Construction Loan Only",
+              "label": "Construction Loan Only",
+              "groupId": "ConstructionLoanOnly",
+              "onSelect": {
+                "setField": "purchaseType",
+                "value": "Resale",
+                "clearFields": [
+                  "constructionLoanUnderstanding",
+                  "plotOnLoan",
+                  "constructionOnLoan",
+                  "depositAsPerATS",
+                  "agreementSellValue",
+                  "deposit",
+                  "dealValue",
+                  "anyLoanIsActive",
+                  "runningLoan",
+                  "ApplicantIsNRI",
+                  "asPerMap",
+                  "approvedByAuthority",
+                  "approvedBankForSelectedByUser"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stepId": "existing_obligation",
+      "stepTitle": "Existing Obligation",
+      "showWhen": {
+        "and": [
+          { "!=": [{ var: "unSecureLoanType" }, null] },
+          { "!=": [{ var: "unSecureLoanType" }, ""] }
+        ]
+      },
+      "questions": [
+        {
+          "id": "q4_existing_obligation",
+          "question": "Do you have any existing obligation?",
+          "description": "This helps us understand your current financial commitments",
+          "type": "Radio",
+          "fieldName": "existingLoan",
+          "required": true,
+          "options": [
+            {
+              "value": "Yes, in the form of loans",
+              "label": "Yes, in the form of loans",
+              "groupId": "ExistingLoanOnlyLoan",
+              "onSelect": {
+                "clearFields": ["LoanType", "LoanActivity"]
+              }
+            },
+            {
+              "value": "No, I don't have any",
+              "label": "No, I don't have any",
+              "groupId": "ExistingLoanNo",
+              "onSelect": {
+                "setField": "LoanType",
+                "value": "New Loan",
+                "clearFields": ["LoanActivity"]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stepId": "proceed_with_loan",
+      "stepTitle": "How to Proceed",
+      "showWhen": {
+        "and": [
+          { "!=": [{ var: "existingLoan" }, null] },
+          { "!=": [{ var: "existingLoan" }, "No, I don't have any"] },
+          { "!=": [{ var: "unSecureLoanType" }, "Drop-line OverDraft (DOD)"] }
+        ]
+      },
+      "questions": [
+        {
+          "id": "q5_proceed_with_loan",
+          "question": "How would you like to proceed with your loan?",
+          "description": "Choose the option that best describes your loan requirements",
+          "type": "Radio",
+          "fieldName": "secureLoanType",
+          "required": true,
+          "options": [
+            {
+              "value": "Start Fresh with New Loan",
+              "label": "Start Fresh with New Loan",
+              "groupId": "Start Fresh with New Loan LoanType",
+              "showWhen": {
+                "and": [
+                  { "==": [{ var: "LoanName" }, "Loan Against Property"] },
+                  { "==": [{ var: "LoanType" }, "New Loan"] }
+                ]
+              }
+            },
+            {
+              "value": "To repay or settle existing loans",
+              "label": "To repay or settle existing loans",
+              "groupId": "Debt Consolidation secureLoanType",
+              "showWhen": {
+                "and": [
+                  { "==": [{ var: "LoanName" }, "Loan Against Property"] },
+                  { "==": [{ var: "LoanType" }, "New Loan"] }
+                ]
+              }
+            },
+            {
+              "value": "To repay or settle existing loans",
+              "label": "To repay or settle existing loans",
+              "groupId": "Debt Consolidation with Top-Up Amount secureLoanType",
+              "showWhen": {
+                "or": [
+                  { "==": [{ var: "LoanType" }, "Balance Transfer With Top-up"] },
+                  { "==": [{ var: "LoanType" }, "Top-up Only"] }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": {
+    "personal_loan": {
+      "title": "Note-worthy",
+      "content": "Personal loan is intended for salaried people as well as Directors of the Pvt Ltd companies, who receive regular monthly salary. For loan amounts exceeding ₹50 lakhs (details will be requested later), lenders typically require collateral. In such cases, a Loan Against Property (LAP) may be a more suitable option, offering improved eligibility and terms.",
+      "showWhen": {
+        "==": [{ var: "LoanName" }, "Personal Loan"]
+      }
+    },
+    "business_loan": {
+      "title": "Note-worthy",
+      "content": "Business loans are exclusively for GST registered business entities, with a minimum of three years' filed ITRs. For loan amounts exceeding ₹50 lakhs (details will be requested later), lenders typically require collateral. In such cases, a Loan Against Property (LAP) may be a more suitable option, offering improved eligibility and terms.",
+      "showWhen": {
+        "==": [{ var: "LoanName" }, "Business Loan"]
+      }
+    },
+    "professional_loan": {
+      "title": "Note-worthy",
+      "content": "Professional loan is intended for self-employed professionals i.e. CA, CS, MBBS, Dentist, Lawyer or Architect. For loan amounts exceeding ₹50 lakhs (details will be requested later), lenders typically require collateral. In such cases, a Loan Against Property (LAP) may be a more suitable option, offering improved eligibility and terms.",
+      "showWhen": {
+        "==": [{ var: "LoanName" }, "Professional Loan"]
+      }
+    }
+  },
+  "navigation": {
+    "nextButton": {
+      "text": "Next",
+      "action": "navigate",
+      "target": "dynamic",
+      "logic": {
+        "Home Loan": "./home-loans/property-identification",
+        "Loan Against Property": "./lap/property-identification",
+        "Plot Loan": "./plot-loans/selection",
+        "Business Loan": "./collateral-free-loans/selection",
+        "Personal Loan": "./collateral-free-loans/selection",
+        "Professional Loan": "./collateral-free-loans/selection"
+      }
+    },
+    "backButton": {
+      "text": "Back",
+      "action": "navigate",
+      "target": "/"
+    }
+  },
+  "validation": {
+    "required": ["LoanName"],
+    "conditional": {
+      "LAPType": {
+        "required": true,
+        "showWhen": {
+          "==": [{ var: "LoanName" }, "Loan Against Property"]
+        }
+      },
+      "unSecureLoanType": {
+        "required": true,
+        "showWhen": {
+          "in": [
+            { var: "LoanName" },
+            ["Business Loan", "Personal Loan", "Professional Loan"]
+          ]
+        }
+      }
+    }
+  }
+} 

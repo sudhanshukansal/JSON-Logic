@@ -1,0 +1,744 @@
+{
+    "categories": {
+        "basic_demographics": {
+            "title": "Basic Demographics",
+            "questions": [
+                {
+                    "question": "What is your age group?",
+                    "type": "age",
+                    "options": {
+                        "18-25": {
+                            "feedback": "📊 Great time to start financial planning!",
+                            "score": 2
+                        },
+                        "26-35": {
+                            "feedback": "🪙 Prime earning & investment years!",
+                            "score": 4
+                        },
+                        "36-45": {
+                            "feedback": "📈 Time to focus on wealth growth!",
+                            "score": 5
+                        },
+                        "46-55": {
+                            "feedback": "🏦 Consider retirement strategies!",
+                            "score": 3
+                        },
+                        "56+": {
+                            "feedback": "🔄 Ensure a steady passive income!",
+                            "score": 2
+                        }
+                    }
+                },
+                {
+                    "question": "What is your current employment status?",
+                    "type": "employment-status",
+                    "options": {
+                        "Employed": {
+                            "feedback": "✅ Steady income stream!",
+                            "score": 5
+                        },
+                        "Self-employed": {
+                            "feedback": "📊 Diversification is key!",
+                            "score": 4
+                        },
+                        
+                        "Retired": {
+                            "feedback": "🏡 Plan for long-term financial security!",
+                            "score": 3
+                        }
+                        
+                    }
+                },
+                {
+                    "question": "What is your monthly income range?",
+                    "type": "income-range",
+                    "options": {
+                        "< ₹25K": {
+                            "feedback": "📈 Consider boosting income streams!",
+                            "score": 1
+                        },
+                        "₹25K-50K": {
+                            "feedback": "⚖️ Manage savings wisely!",
+                            "score": 2
+                        },
+                        "₹50K-1L": {
+                            "feedback": "🪙 Good range to grow wealth!",
+                            "score": 4
+                        },
+                        "₹1L-2L": {
+                            "feedback": "🏦 Investment planning is key!",
+                            "score": 5
+                        },
+                        "₹2L+": {
+                            "feedback": "🚀 Maximize investments for long-term gains!",
+                            "score": 6
+                        }
+                    }
+                },
+                {
+                    "question": "How many dependents do you financially support?",
+                    "type": "financially-support",
+                    "options": {
+                        "None": {
+                            "feedback": "✅ Easier to save & invest!",
+                            "score": 5
+                        },
+                        "1-2": {
+                            "feedback": "⚖️ Plan a balanced budget!",
+                            "score": 4
+                        },
+                        "3-4": {
+                            "feedback": "🛡️ Consider insurance & savings!",
+                            "score": 3
+                        },
+                        "5+": {
+                            "feedback": "⚠️ Critical to have strong financial planning!",
+                            "score": 2
+                        }
+                    }
+                },
+                {
+                    "question": "What is your primary financial goal right now?",
+                    "type": "financial-goal",
+                    "options": {
+                        "Saving for emergencies": {
+                            "feedback": "🛡️ Great habit for stability!",
+                            "score": 5
+                        },
+                        "Reducing debt": {
+                            "feedback": "✅ Good move for financial freedom!",
+                            "score": 4
+                        },
+                        "Growing wealth": {
+                            "feedback": "📈 Smart strategy for the future!",
+                            "score": 5
+                        },
+                        "Retirement planning": {
+                            "feedback": "🏡 Long-term security is key!",
+                            "score": 4
+                        },
+                        "Managing expenses": {
+                            "feedback": "🪙 Effective budgeting leads to savings!",
+                            "score": 3
+                        },
+                        "Increasing income": {
+                            "feedback": "🚀 More income = more financial freedom!",
+                            "score": 4
+                        }
+                    }
+                },
+                {
+                   
+                    "type": "complete question"
+                   
+                }
+            ]
+        },
+        "income_budgeting": {
+            "title": "Income & Budgeting",
+            "questions": [
+                {
+                    "question": "Do you track your monthly income and expenses?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "✅ Excellent habit for financial control!",
+                            "score": 5
+                        },
+                        "Sometimes": {
+                            "feedback": "⚖️ Good start! Aim for consistency.",
+                            "score": 3
+                        },
+                        "No": {
+                            "feedback": "⚠️ Tracking expenses can improve savings!",
+                            "score": 1
+                        }
+                    }
+                },
+                {
+                    "question": "How much of your income do you save each month?",
+                    "type": "single-choice",
+                    "options": {
+                        "None": {
+                            "feedback": "⚠️ Start small—saving builds security!",
+                            "score": 1
+                        },
+                        "<10%": {
+                            "feedback": "🔄 Consider increasing savings gradually.",
+                            "score": 2
+                        },
+                        "10-20%": {
+                            "feedback": "✅ Good balance between spending & saving!",
+                            "score": 4
+                        },
+                        "20-30%": {
+                            "feedback": "📈 Strong savings habit! Keep going!",
+                            "score": 5
+                        },
+                        "30%+": {
+                            "feedback": "🚀 Excellent! Your future self will thank you!",
+                            "score": 6
+                        }
+                    }
+                },
+                {
+                    "question": "Do you have a set monthly budget for discretionary expenses?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "✅ Smart budgeting keeps finances stable!",
+                            "score": 5
+                        },
+                        "No": {
+                            "feedback": "⚠️ A budget helps avoid overspending!",
+                            "score": 2
+                        },
+                        "Sometimes": {
+                            "feedback": "⚖️ Try to make budgeting a habit!",
+                            "score": 3
+                        }
+                    }
+                },
+                {
+                    "question": "How often do you struggle to cover necessary expenses?",
+                    "type": "single-choice",
+                    "options": {
+                        "Never": {
+                            "feedback": "✅ Great financial stability!",
+                            "score": 5
+                        },
+                        "Rarely": {
+                            "feedback": "👍 Good, but keep an emergency fund.",
+                            "score": 4
+                        },
+                        "Sometimes": {
+                            "feedback": "⚠️ Consider reducing non-essential spending.",
+                            "score": 2
+                        },
+                        "Often": {
+                            "feedback": "🚨 Focus on budgeting & increasing income!",
+                            "score": 1
+                        }
+                    }
+                },
+                {
+                    "question": "Do you have multiple income sources?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "🚀 Diversifying income is a great strategy!",
+                            "score": 5
+                        },
+                        "No": {
+                            "feedback": "💡 Consider side income for security!",
+                            "score": 2
+                        },
+                        "Planning to add one": {
+                            "feedback": "✅ Smart move for financial growth!",
+                            "score": 4
+                        }
+                    }
+                },
+                {
+                    "question": "How much do you spend on non-essential expenses (dining out, shopping, subscriptions)?",
+                    "type": "single-choice",
+                    "options": {
+                        "Minimal": {
+                            "feedback": "✅ Excellent! Prioritizing savings pays off!",
+                            "score": 5
+                        },
+                        "Moderate": {
+                            "feedback": "⚖️ Balance is key—track spending habits!",
+                            "score": 3
+                        },
+                        "High": {
+                            "feedback": "⚠️ Consider reducing unnecessary expenses!",
+                            "score": 1
+                        }
+                    }
+                },
+                {
+                   
+                    "type": "complete question"
+                   
+                }
+            ]
+        },
+        "savings_emergency": {
+            "title": "Savings & Emergency Fund",
+            "questions": [
+                {
+                    "question": "Do you have an emergency fund?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "✅ Great! You're financially prepared!",
+                            "score": 5
+                        },
+                        "No": {
+                            "feedback": "⚠️ Start saving! Emergencies are unpredictable.",
+                            "score": 1
+                        },
+                        "Planning to start one": {
+                            "feedback": "💡 Good decision! Start with small amounts.",
+                            "score": 3
+                        }
+                    }
+                },
+                {
+                    "question": "How many months’ worth of expenses can your savings cover?",
+                    "type": "single-choice",
+                    "options": {
+                        "None": {
+                            "feedback": "🚨 High risk! Try to build a safety net.",
+                            "score": 1
+                        },
+                        "<3 months": {
+                            "feedback": "⚠️ Consider saving more for security.",
+                            "score": 3
+                        },
+                        "3-6 months": {
+                            "feedback": "✅ Solid backup! Keep going.",
+                            "score": 4
+                        },
+                        "6+ months": {
+                            "feedback": "🚀 Excellent! You're well-prepared!",
+                            "score": 5
+                        }
+                    }
+                },
+                {
+                    "question": "Have you ever faced a financial crisis due to a lack of savings?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "⚠️ Tough lesson! Time to build savings.",
+                            "score": 2
+                        },
+                        "No": {
+                            "feedback": "✅ Great! Keep up your saving habits!",
+                            "score": 5
+                        }
+                    }
+                },
+                {
+                    "question": "Where do you primarily save your money?",
+                    "type": "single-choice",
+                    "options": {
+                        "Bank savings account": {
+                            "feedback": "✅ Secure & accessible choice!",
+                            "score": 5
+                        },
+                        "Fixed deposits": {
+                            "feedback": "📈 Good for long-term security!",
+                            "score": 4
+                        },
+                        "Cash at home": {
+                            "feedback": "⚠️ Risky! Consider safer options.",
+                            "score": 2
+                        },
+                        "Digital wallets": {
+                            "feedback": "⚖️ Convenient, but low returns!",
+                            "score": 3
+                        },
+                        "Other": {
+                            "feedback": "💡 Diversifying savings is a smart move!",
+                            "score": 4
+                        }
+                    }
+                },
+                {
+                    "question": "Are you actively saving for future financial goals?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "🚀 Fantastic! Stay consistent.",
+                            "score": 5
+                        },
+                        "No": {
+                            "feedback": "⚠️ Start planning! Future you will thank you.",
+                            "score": 1
+                        },
+                        "Occasionally": {
+                            "feedback": "🔄 Try to make saving a habit.",
+                            "score": 3
+                        }
+                    }
+                },
+                {
+                   
+                    "type": "complete question"
+                   
+                }
+            ]
+        },
+        "investments_wealth": {
+            "title": "Investments & Wealth Growth",
+            "questions": [
+                {
+                    "question": "Do you invest regularly?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "🚀 Great habit! Investing regularly builds wealth.",
+                            "score": 5
+                        },
+                        "No": {
+                            "feedback": "⚠️ Time to start! Investing helps money grow.",
+                            "score": 1
+                        },
+                        "Planning to start": {
+                            "feedback": "💡 Good decision! Start small and be consistent.",
+                            "score": 3
+                        }
+                    }
+                },
+                {
+                    "question": "What investment types do you currently have?",
+                    "type": "multi-choice",
+                    "options": {
+                        "Stocks": {
+                            "feedback": "📈 High potential! Stay informed.",
+                            "score": 5
+                        },
+                        "Mutual Funds": {
+                            "feedback": "🪙 Great for diversification!",
+                            "score": 4
+                        },
+                        "FD/RD": {
+                            "feedback": "🛡️ Safe choice, but consider diversifying.",
+                            "score": 3
+                        },
+                        "Real Estate": {
+                            "feedback": "🏡 Solid long-term investment!",
+                            "score": 5
+                        },
+                        "Gold": {
+                            "feedback": "⚖️ Good hedge against inflation!",
+                            "score": 4
+                        },
+                        "Crypto": {
+                            "feedback": "🚀 High risk, high reward! Invest wisely.",
+                            "score": 3
+                        },
+                        "None": {
+                            "feedback": "⚠️ Consider starting! Even small investments matter.",
+                            "score": 1
+                        }
+                    }
+                },
+                {
+                    "question": "How do you assess your investment risk tolerance?",
+                    "type": "single-choice",
+                    "options": {
+                        "Low": {
+                            "feedback": "🛡️ Conservative approach, great for stability.",
+                            "score": 3
+                        },
+                        "Medium": {
+                            "feedback": "⚖️ Balanced approach! Diversification is key.",
+                            "score": 4
+                        },
+                        "High": {
+                            "feedback": "🚀 Growth-focused! Ensure calculated risks.",
+                            "score": 5
+                        },
+                        "Not sure": {
+                            "feedback": "💡 Consider assessing your risk tolerance first.",
+                            "score": 2
+                        }
+                    }
+                },
+                {
+                    "question": "Do you review and adjust your investments periodically?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "✅ Smart move! Regular review maximizes returns.",
+                            "score": 5
+                        },
+                        "No": {
+                            "feedback": "⚠️ Time to start! Monitoring helps avoid losses.",
+                            "score": 1
+                        },
+                        "Rarely": {
+                            "feedback": "🔄 Try reviewing more often for better growth.",
+                            "score": 3
+                        }
+                    }
+                },
+                {
+                    "question": "What is your preferred investment horizon?",
+                    "type": "single-choice",
+                    "options": {
+                        "Short-term (1-3 years)": {
+                            "feedback": "📆 Quick returns, but be mindful of risks.",
+                            "score": 3
+                        },
+                        "Medium-term (3-7 years)": {
+                            "feedback": "⚖️ Balanced growth with stability.",
+                            "score": 4
+                        },
+                        "Long-term (7+ years)": {
+                            "feedback": "🚀 Excellent! Long-term investments build wealth.",
+                            "score": 5
+                        }
+                    }
+                },
+                {
+                   
+                    "type": "complete question"
+                   
+                }
+            ]
+        },
+        "debt_management": {
+            "title": "Debt & Loan Management",
+            "questions": [
+                {
+                    "question": "Do you currently have any loans or outstanding debts?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "⚠️ Managing debt wisely is key to financial health.",
+                            "score": 2
+                        },
+                        "No": {
+                            "feedback": "✅ Great! Being debt-free provides financial freedom.",
+                            "score": 5
+                        }
+                    }
+                },
+                {
+                    "question": "What type of loans do you have?",
+                    "type": "multi-choice",
+                    "options": {
+                        "Home loan": {
+                            "feedback": "🏡 A long-term investment, but ensure affordability.",
+                            "score": 3
+                        },
+                        "Personal loan": {
+                            "feedback": "💳 Manage wisely to avoid high interest costs.",
+                            "score": 2
+                        },
+                        "Car loan": {
+                            "feedback": "🚗 A necessity, but keep EMI within limits.",
+                            "score": 2
+                        },
+                        "Credit card debt": {
+                            "feedback": "⚠️ High-interest debt! Pay off as soon as possible.",
+                            "score": 1
+                        },
+                        "Education loan": {
+                            "feedback": "🎓 Good investment in your future!",
+                            "score": 4
+                        },
+                        "Other": {
+                            "feedback": "🔍 Ensure you understand loan terms and repayment plans.",
+                            "score": 2
+                        }
+                    }
+                },
+                {
+                    "question": "Are you able to pay off your monthly EMIs on time?",
+                    "type": "single-choice",
+                    "options": {
+                        "Always": {
+                            "feedback": "✅ Excellent! Timely payments build good credit.",
+                            "score": 5
+                        },
+                        "Sometimes": {
+                            "feedback": "⚠️ Try to prioritize timely EMI payments.",
+                            "score": 2
+                        },
+                        "Struggle Often": {
+                            "feedback": "🚨 Consider restructuring your debts or seeking advice.",
+                            "score": 1
+                        }
+                    }
+                },
+                {
+                    "question": "Have you ever defaulted on a loan or credit card payment?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "⚠️ Defaults impact your credit score. Plan repayments wisely.",
+                            "score": 1
+                        },
+                        "No": {
+                            "feedback": "✅ Great! Maintaining a good credit record is important.",
+                            "score": 5
+                        }
+                    }
+                },
+                {
+                    "question": "How much of your income goes towards debt repayment?",
+                    "type": "single-choice",
+                    "options": {
+                        "<10%": {
+                            "feedback": "✅ Excellent! Low debt ratio keeps finances healthy.",
+                            "score": 5
+                        },
+                        "10-30%": {
+                            "feedback": "⚖️ Manageable, but keep track of other expenses.",
+                            "score": 4
+                        },
+                        "30-50%": {
+                            "feedback": "⚠️ Consider reducing debt to improve financial flexibility.",
+                            "score": 2
+                        },
+                        "50%+": {
+                            "feedback": "🚨 High debt burden! Consider consolidating or restructuring.",
+                            "score": 1
+                        }
+                    }
+                },
+                {
+                    "question": "Are you actively working on reducing your debt?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "✅ Smart move! Reducing debt boosts financial stability.",
+                            "score": 5
+                        },
+                        "No": {
+                            "feedback": "⚠️ It's never too late! Consider a debt reduction plan.",
+                            "score": 2
+                        },
+                        "Not sure how": {
+                            "feedback": "💡 Seek financial advice or plan for gradual repayment.",
+                            "score": 3
+                        }
+                    }
+                },
+                {
+                   
+                    "type": "complete question"
+                   
+                }
+            ]
+        },
+        "insurance_retirement": {
+            "title": "Insurance, Retirement & Future Planning",
+            "questions": [
+                {
+                    "question": "Do you have health insurance?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "✅ Great! Health insurance is essential for financial security.",
+                            "score": 5
+                        },
+                        "No": {
+                            "feedback": "⚠️ Consider getting one to protect against medical emergencies.",
+                            "score": 2
+                        },
+                        "Employer-provided only": {
+                            "feedback": "🛡️ Good, but check if additional coverage is needed.",
+                            "score": 4
+                        }
+                    }
+                },
+                {
+                    "question": "Do you have life insurance coverage?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "✅ Smart move! Life insurance provides security for your loved ones.",
+                            "score": 5
+                        },
+                        "No": {
+                            "feedback": "⚠️ Life insurance ensures your family’s financial safety. Consider getting one.",
+                            "score": 2
+                        },
+                        "Planning to buy": {
+                            "feedback": "💡 A good decision! Compare plans to find the best coverage.",
+                            "score": 4
+                        }
+                    }
+                },
+                {
+                    "question": "Have you started saving for retirement?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "✅ Excellent! Early retirement planning ensures financial freedom.",
+                            "score": 5
+                        },
+                        "No": {
+                            "feedback": "⚠️ Start as soon as possible to build a strong financial future.",
+                            "score": 2
+                        },
+                        "Planning to start soon": {
+                            "feedback": "💡 A good plan! The earlier you start, the better.",
+                            "score": 4
+                        }
+                    }
+                },
+                {
+                    "question": "What is your preferred retirement age?",
+                    "type": "single-choice",
+                    "options": {
+                        "50-55": {
+                            "feedback": "🎯 Early retirement is great! Ensure strong financial planning.",
+                            "score": 5
+                        },
+                        "56-60": {
+                            "feedback": "✅ A balanced choice! Keep investing for a secure future.",
+                            "score": 4
+                        },
+                        "61-65": {
+                            "feedback": "📅 A common choice! Ensure your retirement fund lasts long.",
+                            "score": 3
+                        },
+                        "Not sure yet": {
+                            "feedback": "💡 Consider setting a target and planning accordingly.",
+                            "score": 2
+                        }
+                    }
+                },
+                {
+                    "question": "Do you have a retirement investment plan (EPF, PPF, NPS, Pension Fund)?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "✅ Smart choice! Retirement funds ensure long-term stability.",
+                            "score": 5
+                        },
+                        "No": {
+                            "feedback": "⚠️ Consider starting a retirement investment plan soon.",
+                            "score": 2
+                        },
+                        "Not sure what to choose": {
+                            "feedback": "💡 Explore options like EPF, PPF, and NPS to secure your future.",
+                            "score": 3
+                        }
+                    }
+                },
+                {
+                    "question": "Do you regularly review and update your financial plans?",
+                    "type": "single-choice",
+                    "options": {
+                        "Yes": {
+                            "feedback": "✅ Excellent! Regular reviews keep your finances on track.",
+                            "score": 5
+                        },
+                        "No": {
+                            "feedback": "⚠️ Reviewing your financial plan ensures long-term success.",
+                            "score": 2
+                        },
+                        "Sometimes": {
+                            "feedback": "🔄 Good! Try to make it a consistent habit.",
+                            "score": 3
+                        }
+                    }
+                },
+                {
+                   
+                    "type": "complete question"
+                   
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,106 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+body {
+  font-family:
+    "Poppins",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+a {
+  color: #1175bc;
+}
+
+a[href=""] {
+  color: #ef4444;
+}
+
+@layer utilities {
+  .text-title {
+    @apply text-[1.2rem] leading-[1.75rem] 
+           sm:text-[1.4rem] sm:leading-[1.75rem]
+           md:text-[1.75rem] md:leading-[2rem] 
+           lg:text-[2.2rem] lg:leading-[2.4rem];
+  }
+
+  .text-subTitle {
+    @apply text-[1.1rem] leading-[1.75rem] 
+           sm:text-[1.2rem] sm:leading-[1.75rem]
+           md:text-[1.55rem] md:leading-[2rem];
+  }
+
+  .text-sectionHeading {
+    @apply text-[1.1rem] leading-[1.75rem] 
+    md:text-[1.2rem] md:leading-[2rem];
+  }
+
+  .text-cardHeading {
+    @apply text-[0.9rem] leading-[1.5rem]
+    sm:text-[1rem] md:leading-[1.75rem];
+  }
+  .text-subPara {
+    @apply text-[0.850rem] leading-[1.2rem]
+    md:text-[0.9rem] md:leading-[1.5rem]
+    xs:max-w-full;
+  }
+  .text-para {
+    @apply text-[0.750rem] leading-[1.1rem]
+     sm:text-[0.850rem] sm:leading-[1.2rem]
+     md:text-[0.9rem] md:leading-[1.5rem]
+     xs:max-w-full;
+  }
+
+  .text-leastPara {
+    @apply text-[0.720rem] leading-[1.1rem]
+     sm:text-[0.820rem] sm:leading-[1.2rem];
+  }
+  .mobile-titleSize {
+    @apply text-[3.5vw];
+  }
+  .mobile-paraSize {
+    @apply text-[2.8vw];
+  }
+}
+
+@keyframes scroll-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-right {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-scroll-left {
+  animation: scroll-left linear infinite;
+}
+
+.animate-scroll-right {
+  animation: scroll-right linear infinite;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom hover effects */
+.group:hover .group-hover\:scale-110 {
+  transform: scale(1.1);
+}

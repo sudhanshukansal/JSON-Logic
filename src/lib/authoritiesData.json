@@ -1,0 +1,722 @@
+{
+    "Arunachal Pradesh": {
+        "Itanagar": [
+            "Department of Urban Development & Housing",
+            "Department of Town Planning",
+            "Directorate of Urban Local Bodies"
+        ],
+        "Tawang": [
+            "Department of Urban Development & Housing"
+        ],
+        "Bomdila": [
+            "Department of Urban Development & Housing"
+        ],
+        "Seppa": [
+            "Department of Urban Development & Housing"
+        ],
+        "Pasighat": [
+            "Department of Urban Development & Housing"
+        ],
+        "Tezu": [
+            "Department of Urban Development & Housing"
+        ],
+        "Palin": [
+            "Department of Urban Development & Housing"
+        ],
+        "Khonsa": [
+            "Department of Urban Development & Housing"
+        ],
+        "Roing": [
+            "Department of Urban Development & Housing"
+        ],
+        "Boleng": [
+            "Department of Urban Development & Housing"
+        ],
+        "Aalo": [
+            "Department of Urban Development & Housing"
+        ],
+        "Hawai": [
+            "Department of Urban Development & Housing"
+        ],
+        "Yingkiong": [
+            "Department of Urban Development & Housing"
+        ],
+        "Anini": [
+            "Department of Urban Development & Housing"
+        ],
+        "Koloriang": [
+            "Department of Urban Development & Housing"
+        ]
+    },
+    "Assam": {
+        "Guwahati": [
+            "Guwahati Metropolitan Development Authority",
+            "Guwahati Municipal Corporation",
+            "Guwahati Jal Board",
+            "Guwahati Smart City Limited"
+        ],
+        "Tezpur": [
+            "Tezpur Development Authority"
+        ],
+        "Dibrugarh": [
+            "Dibrugarh Development Authority"
+        ],
+        "Silchar": [
+            "Silchar Development Authority"
+        ],
+        "Tinsukia": [
+            "Tinsukia Development Authority"
+        ],
+        "Sivasagar": [
+            "Sivasagar Development Authority"
+        ],
+        "Jorhat": [
+            "Jorhat Development Authority"
+        ],
+        "Nazira": [
+            "Nazira Development Authority"
+        ],
+        "Tezpur": [
+            "Tezpur Development Authority"
+        ],
+        "Nagaon": [
+            "Nagaon Development Authority"
+        ],
+        "Jagiroad": [
+            "Jagiroad Development Authority"
+        ],
+        "Nalbari": [
+            "Nalbari Development Authority"
+        ],
+        "Bongaigaon": [
+            "Bongaigaon Development Authority"
+        ],
+        "North Lakhimpur": [
+            "North Lakhimpur Development Authority"
+        ],
+        "Sonari": [
+            "Sonari Development Authority"
+        ],
+        "Diphu": [
+            "Diphu Development Authority"
+        ],
+        "Dergaon": [
+            "Dergaon Development Authority"
+        ],
+        "B. Chariali": [
+            "B. Chariali Development Authority"
+        ],
+        "Karimganj": [
+            "Karimganj Development Authority"
+        ],
+        "Dhubri-Gouripur": [
+            "Dhubri-Gouripur Development Authority"
+        ],
+        "Mangaldoi": [
+            "Mangaldoi Development Authority"
+        ],
+        "Goalpara": [
+            "Goalpara Development Authority"
+        ],
+        "Kokrajhar": [
+            "Kokrajhar Development Authority"
+        ],
+        "Dhemaji": [
+            "Dhemaji Development Authority"
+        ],
+        "Barpeta": [
+            "Barpeta Development Authority"
+        ]
+    },
+    "Bihar": {
+        "Patna": [
+            "Bihar Urban Infrastructure Development Corporation (BUIDCO)",
+            "Patna Regional Development Authority",
+            "Patna Municipal Corporation",
+            "Bihar State Housing Board (BSHB)"
+        ],
+        "Muzaffarpur": [
+            "Muzaffarpur Municipal Corporation"
+        ],
+        "Bhagalpur": [
+            "Bhagalpur Municipal Corporation"
+        ],
+        "Gaya": [
+            "Gaya Municipal Corporation"
+        ],
+        "Purnea": [
+            "Purnea Municipal Corporation"
+        ],
+        "Darbhanga": [
+            "Darbhanga Municipal Corporation"
+        ],
+        "Hajipur": [
+            "Hajipur Municipal Council"
+        ],
+        "Begusarai": [
+            "Begusarai Municipal Council"
+        ],
+        "Ara": [
+            "Ara Municipal Council"
+        ],
+        "Katihar": [
+            "Katihar Municipal Council"
+        ]
+    },
+    "Chhattisgarh": {
+        "Raipur": [
+            "Raipur Municipal Corporation",
+            "Raipur Development Authority",
+            "Nava Raipur Atal Nagar Vikas Pradhikaran (NRANVP)",
+            "Chhattisgarh Housing Board"
+        ],
+        "Bilaspur": [
+            "Bilaspur Municipal Corporation"
+        ],
+        "Durg": [
+            "Durg Municipal Corporation"
+        ],
+        "Bhilai": [
+            "Bhilai Municipal Corporation"
+        ],
+        "Korba": [
+            "Korba Municipal Corporation"
+        ],
+        "Rajnandgaon": [
+            "Rajnandgaon Municipal Corporation"
+        ],
+        "Jagdalpur": [
+            "Jagdalpur Municipal Corporation"
+        ],
+        "Ambikapur": [
+            "Ambikapur Municipal Corporation"
+        ],
+        "Raigarh": [
+            "Raigarh Municipal Corporation"
+        ],
+        "Chirmiri": [
+            "Chirmiri Municipal Corporation"
+        ],
+        "Dhamtari": [
+            "Dhamtari Municipal Corporation"
+        ],
+        "Bhilai Charoda": [
+            "Bhilai Charoda Municipal Corporation"
+        ],
+        "Birgaon": [
+            "Birgaon Municipal Corporation"
+        ],
+        "Risali": [
+            "Risali Municipal Corporation"
+        ]
+    },
+    "Delhi": {
+        "Delhi": [
+            "Delhi Development Authority (DDA)",
+            "Department of Urban Development, GNCTD",
+            "Delhi Urban Shelter Improvement Board (DUSIB)",
+            "Municipal Corporation of Delhi (MCD)",
+            "New Delhi Municipal Council (NDMC)",
+            "Delhi Cantonment Board",
+            "Trans-Yamuna Area Development Board"
+        ]
+    },
+    "Goa": {
+        "North Goa": {
+            "Panaji": [
+                "North Goa Planning and Development Authority (NGPDA)",
+                "Goa State Urban Development Agency (GSUDA)",
+                "Department of Urban Development, Government of Goa"
+            ],
+            "Mapusa": [
+                "North Goa Planning and Development Authority (NGPDA)"
+            ],
+            "Ponda": [
+                "North Goa Planning and Development Authority (NGPDA)"
+            ]
+        },
+        "South Goa": {
+            "Margao": [
+                "South Goa Planning and Development Authority (SGPDA)"
+            ],
+            "Vasco da Gama": [
+                "Mormugao Planning and Development Authority (MPDA)"
+            ]
+        },
+        "Statewide": [
+            "Goa Housing Board (GHB)"
+        ]
+    },
+    "Gujarat": {
+        "Ahmedabad": [
+            "Ahmedabad Urban Development Authority (AUDA)",
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Gandhinagar": [
+            "Gandhinagar Urban Development Authority (GUDA)",
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Surat": [
+            "Surat Urban Development Authority (SUDA)",
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Vadodara": [
+            "Vadodara Urban Development Authority (VUDA)",
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Rajkot": [
+            "Rajkot Urban Development Authority (RUDA)",
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Bhavnagar": [
+            "Bhavnagar Area Development Authority (BHADA)",
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Jamnagar": [
+            "Jamnagar Area Development Authority (JADA)",
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Junagadh": [
+            "Junagadh Urban Development Authority (JUDA)",
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Bhuj": [
+            "Bhuj Area Development Authority (BHADA)",
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Bharuch": [
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Vapi": [
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Veraval": [
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Porbandar": [
+            "Gujarat Housing Board (GHB)"
+        ],
+        "Gandhidham": [
+            "Gujarat Housing Board (GHB)"
+        ]
+    },
+    "Haryana": {
+        "Statewide": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP)",
+            "Housing Board Haryana (HBH)",
+            "Haryana Urban Infrastructure Development Board (HUIDB)",
+            "Town and Country Planning Department, Haryana",
+            "State Urban Development Authority (SUDA)"
+        ],
+        "Gurugram": [
+            "Gurugram Metropolitan Development Authority (GMDA)"
+        ],
+        "Faridabad": [
+            "Faridabad Metropolitan Development Authority (FMDA)"
+        ],
+        "Panchkula": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Panchkula Zone"
+        ],
+        "Rohtak": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Rohtak Zone"
+        ],
+        "Hisar": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Hisar Zone"
+        ],
+        "Ambala": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Panchkula Zone"
+        ],
+        "Karnal": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Panchkula Zone"
+        ],
+        "Yamunanagar": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Panchkula Zone"
+        ],
+        "Sonipat": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Rohtak Zone"
+        ],
+        "Panipat": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Rohtak Zone"
+        ],
+        "Bhiwani": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Hisar Zone"
+        ],
+        "Jind": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Hisar Zone"
+        ],
+        "Sirsa": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Hisar Zone"
+        ],
+        "Rewari": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Gurugram Zone"
+        ],
+        "Narnaul": [
+            "Haryana Shahari Vikas Pradhikaran (HSVP) - Gurugram Zone"
+        ]
+    },
+    "Karnataka": {
+        "Bangalore": [
+            "Bangalore Development Authority",
+            "Bangalore Metropolitan Region Development Authority"
+        ],
+        "Mysore": [
+            "Mysore Urban Development Authority"
+        ],
+        "Mangalore": [
+            "Mangalore Urban Development Authority"
+        ],
+        "Bijapur": [
+            "Bijapur Urban Development Authority"
+        ],
+        "Hubballi-Dharwad": [
+            "Hubballi-Dharwad Urban Development Authority"
+        ],
+        "Coastal Region": [
+            "Karnataka Coastal Development Authority"
+        ]
+    },
+    "Kerala": {
+        "Cochin": [
+            "Greater Cochin Development Authority"
+        ],
+        "Goshree Islands": [
+            "Goshree Islands Development Authority"
+        ],
+        "Thiruvananthapuram": [
+            "Thiruvananthapuram Development Authority"
+        ],
+        "Kollam": [
+            "Kollam Development Authority"
+        ],
+        "Thrissur": [
+            "Thrissur Development Authority"
+        ],
+        "Statewide": [
+            "Kerala State Housing Board"
+        ]
+    },
+    "Madhya Pradesh": {
+        "Indore": [
+            "Indore Development Authority"
+        ],
+        "Bhopal": [
+            "Bhopal Development Authority"
+        ],
+        "Jabalpur": [
+            "Jabalpur Development Authority"
+        ],
+        "Ujjain": [
+            "Ujjain Development Authority"
+        ],
+        "Gwalior": [
+            "Gwalior Development Authority"
+        ],
+        "Statewide": [
+            "Madhya Pradesh Housing and Infrastructure Development Board"
+        ]
+    },
+    "Maharashtra": {
+        "Mumbai": [
+            "Mumbai Metropolitan Region Development Authority",
+            "City and Industrial Development Corporation"
+        ],
+        "Nagpur": [
+            "Nagpur Improvement Trust",
+            "Nagpur Metropolitan Region Development Authority",
+            "Multi-modal International Cargo Hub and Airport at Nagpur"
+        ],
+        "Nashik": [
+            "Nashik Metropolitan Region Development Authority"
+        ],
+        "Pune": [
+            "Pune Metropolitan Region Development Authority"
+        ]
+    },
+    "Odisha": {
+        "Bhubaneswar": [
+            "Bhubaneswar Development Authority"
+        ],
+        "Cuttack": [
+            "Cuttack Development Authority"
+        ],
+        "Sambalpur": [
+            "Sambalpur Development Authority"
+        ],
+        "Paradeep": [
+            "Paradeep Development Authority"
+        ],
+        "Puri Konark": [
+            "Puri Konark Development Authority"
+        ],
+        "Brahmapur": [
+            "Brahmapur Development Authority"
+        ],
+        "Rourkela": [
+            "Rourkela Development Authority"
+        ]
+    },
+    "Punjab": {
+        "Statewide": [
+            "Punjab Urban Planning and Development Authority (PUDA)",
+            "Department of Housing and Urban Development, Punjab"
+        ],
+        "Amritsar": [
+            "Amritsar Development Authority (ADA)"
+        ],
+        "Jalandhar": [
+            "Jalandhar Development Authority (JDA)"
+        ],
+        "Patiala": [
+            "Patiala Urban Planning and Development Authority (PDA)"
+        ],
+        "Ludhiana": [
+            "Ludhiana Urban Planning and Development Authority (LUDA)"
+        ],
+        "Bathinda": [
+            "Bathinda Development Authority (BDA)"
+        ],
+        "Mohali": [
+            "Greater Mohali Area Development Authority (GMADA)"
+        ],
+        "Gurdaspur": [
+            "Gurdaspur Urban Planning and Development Authority (GUDA)"
+        ],
+        "Ferozepur": [
+            "Ferozepur Urban Planning and Development Authority (FZUPDA)"
+        ],
+        "Kapurthala": [
+            "Kapurthala Urban Planning and Development Authority (KUPDA)"
+        ],
+        "Moga": [
+            "Moga Urban Planning and Development Authority (MUPDA)"
+        ],
+        "Pathankot": [
+            "Pathankot Urban Planning and Development Authority (PUPDA)"
+        ],
+        "Sangrur": [
+            "Sangrur Urban Planning and Development Authority (SUPDA)"
+        ],
+        "Hoshiarpur": [
+            "Hoshiarpur Urban Planning and Development Authority (HUPDA)"
+        ],
+        "Barnala": [
+            "Barnala Urban Planning and Development Authority (BUPDA)"
+        ],
+        "Fazilka": [
+            "Fazilka Urban Planning and Development Authority (FZUPDA)"
+        ],
+        "Mansa": [
+            "Mansa Urban Planning and Development Authority (MUPDA)"
+        ],
+        "Muktsar": [
+            "Muktsar Urban Planning and Development Authority (MKUPDA)"
+        ],
+        "Nawanshahr": [
+            "Nawanshahr Urban Planning and Development Authority (NUPDA)"
+        ],
+        "Ropar": [
+            "Ropar Urban Planning and Development Authority (RUPDA)"
+        ],
+        "Tarn Taran": [
+            "Tarn Taran Urban Planning and Development Authority (TTUPDA)"
+        ]
+    },
+    "Rajasthan": {
+        "Statewide": [
+            "Urban Development & Housing Department (UDH)",
+            "Rajasthan Housing Board (RHB)"
+        ],
+        "Jaipur": [
+            "Jaipur Development Authority (JDA)"
+        ],
+        "Jodhpur": [
+            "Jodhpur Development Authority (JDA)"
+        ],
+        "Ajmer": [
+            "Ajmer Development Authority (ADA)"
+        ],
+        "Udaipur": [
+            "Udaipur Development Authority (UDA)"
+        ],
+        "Kota": [
+            "Kota Development Authority (KDA)"
+        ],
+        "Bikaner": [
+            "Bikaner Development Authority (BDA)"
+        ],
+        "Bharatpur": [
+            "Bharatpur Development Authority (BDA)"
+        ]
+    },
+    "Tamil Nadu": {
+        "Chennai": [
+            "Chennai Metropolitan Development Authority"
+        ],
+        "Coimbatore": [
+            "Coimbatore Urban Development Authority"
+        ],
+        "Salem": [
+            "Salem Urban Development Authority"
+        ],
+        "Madurai": [
+            "Madurai Urban Development Authority"
+        ],
+        "Hosur": [
+            "Hosur Urban Development Authority"
+        ],
+        "Tiruppur": [
+            "Tiruppur Urban Development Authority"
+        ],
+        "Tiruchirappalli": [
+            "Tiruchirappalli Urban Development Authority"
+        ]
+    },
+    "Telangana": {
+        "Hyderabad": [
+            "Hyderabad Metropolitan Development Authority"
+        ],
+        "Nizamabad": [
+            "Nizamabad Urban Development Authority"
+        ],
+        "Karimnagar": [
+            "Satavahana Urban Development Authority"
+        ],
+        "Khammam": [
+            "Stambadri Urban Development Authority"
+        ],
+        "Mahabubnagar": [
+            "Mahabubnagar Urban Development Authority"
+        ],
+        "Warangal": [
+            "Kakatiya Urban Development Authority"
+        ],
+        "Siddipet": [
+            "Siddipet Urban Development Authority"
+        ],
+        "Nalgonda": [
+            "Neelagiri Urban Development Authority"
+        ],
+        "Kodangal": [
+            "Kodangal Area Development Authority"
+        ]
+    },
+    "Uttar Pradesh": {
+        "Lucknow": [
+            "Lucknow Development Authority (LDA)"
+        ],
+        "Kanpur": [
+            "Kanpur Development Authority (KDA)"
+        ],
+        "Ghaziabad": [
+            "Ghaziabad Development Authority (GDA)"
+        ],
+        "Noida": [
+            "Noida Development Authority (NOIDA)"
+        ],
+        "Greater Noida": [
+            "Greater Noida Industrial Development Authority (GNIDA)"
+        ],
+        "Varanasi": [
+            "Varanasi Development Authority (VDA)"
+        ],
+        "Agra": [
+            "Agra Development Authority (ADA)"
+        ],
+        "Meerut": [
+            "Meerut Development Authority (MDA)"
+        ],
+        "Prayagraj": [
+            "Prayagraj Development Authority (PDA)"
+        ],
+        "Bareilly": [
+            "Bareilly Development Authority (BDA)"
+        ],
+        "Moradabad": [
+            "Moradabad Development Authority (MDA)"
+        ],
+        "Aligarh": [
+            "Aligarh Development Authority (ADA)"
+        ],
+        "Saharanpur": [
+            "Saharanpur Development Authority (SDA)"
+        ],
+        "Gorakhpur": [
+            "Gorakhpur Development Authority (GDA)"
+        ],
+        "Jhansi": [
+            "Jhansi Development Authority (JDA)"
+        ],
+        "Ayodhya": [
+            "Ayodhya Development Authority (ADA)"
+        ],
+        "Mathura": [
+            "Mathura-Vrindavan Development Authority (MVDA)"
+        ],
+        "Shahjahanpur": [
+            "Shahjahanpur Development Authority (SDA)"
+        ],
+        "Firozabad": [
+            "Firozabad Development Authority (FDA)"
+        ],
+        "Rampur": [
+            "Rampur Development Authority (RDA)"
+        ],
+        "Raebareli": [
+            "Raebareli Development Authority (RDA)"
+        ],
+        "Budaun": [
+            "Budaun Development Authority (BDA)"
+        ],
+        "Etawah": [
+            "Etawah Development Authority (EDA)"
+        ],
+        "Hapur": [
+            "Hapur-Pilkhuwa Development Authority (HPDA)"
+        ],
+        "Bulandshahr": [
+            "Bulandshahr Development Authority (BDA)"
+        ]
+    },
+    "Uttarakhand": {
+        "Dehradun": [
+            "Mussoorie Dehradun Development Authority"
+        ],
+        "Haridwar": [
+            "Haridwar Roorkee Development Authority"
+        ],
+        "Nainital": [
+            "Nainital Development Authority"
+        ],
+        "Haldwani": [
+            "Haldwani-Kathgodam Development Authority"
+        ],
+        "Rudrapur": [
+            "Rudrapur Development Authority"
+        ]
+    },
+    "West Bengal": {
+        "Kolkata": [
+            "Kolkata Improvement Trust",
+            "Kolkata Metropolitan Development Authority",
+            "West Bengal Housing Infrastructure Development Corporation"
+        ],
+        "Siliguri": [
+            "Siliguri Jalpaiguri Development Authority"
+        ],
+        "Durgapur": [
+            "Durgapur Development Authority"
+        ],
+        "Asansol": [
+            "Asansol Durgapur Development Authority"
+        ],
+        "Howrah": [
+            "Howrah Development Authority"
+        ],
+        "Haldia": [
+            "Haldia Development Authority"
+        ],
+        "Kalyani": [
+            "Kalyani Development Authority"
+        ]
+    }
+}

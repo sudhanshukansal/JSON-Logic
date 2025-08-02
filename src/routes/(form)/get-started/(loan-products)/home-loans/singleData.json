@@ -1,0 +1,523 @@
+{
+  "loanTransaction":{
+    "LoanName": {
+      "question": "What are you looking for?",
+      "value": "Home Loan",
+      "options": [
+        "Home Loan",
+        "Plot Loan",
+        "Loan Against Property",
+        "Business Loan",
+        "Professional Loan",
+        "Personal Loan"
+      ]
+    },
+    "LoanType": {
+      "question": "Type of loan plan",
+      "value": "New Loan",
+      "options": [
+        "New Loan",
+        "Balance Transfer With Top-up",
+        "Balance Transfer Only",
+        "Top-up Only"
+      ]
+    },
+    "propertyIdentified": {
+      "question": "If the property has been identified?",
+      "value": "Yes",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "propertyStateName": {
+      "question": "State Name",
+      "value": "Select Property State",
+      "options": [
+        "Select Property State",
+        "State1",
+        "State2",
+        "State3"
+      ]
+    },
+    "propertyCityName": {
+      "question": "City Name",
+      "value": "Select a City",
+      "options": [
+        "Select a City"
+      ]
+    },
+    "residenceOptionSame": {
+      "question": "Are you residing in the same city where the selected property is located?",
+      "value": "Yes",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "residenceStateName": {
+      "question": "State Name",
+      "value": "Select Residence State",
+      "options": [
+        "Select Residence State",
+        "State1",
+        "State2",
+        "State3"
+      ]
+    },
+    "residenceCityName": {
+      "question": "City Name",
+      "value": "Select a City",
+      "options": [
+        "Select a City"
+      ]
+    },
+    "possessionValue": {
+      "question": "If the possession has been offered by the builder?",
+      "value": "Yes",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "disbursementFuture": {
+      "question": "Is there any outstanding demand from the builder that remains to be disbursed in the future?",
+      "value": "Yes",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "sixMonthsPassedAfterRegistry": {
+      "question": "If the 6 month's tenure has been passed from the registry date?",
+      "value": "Yes",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "approvedByAuthority": {
+      "question": "Please confirm that selected property is situated in officially authorized area by the government?",
+      "value": "Yes",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "asPerMap": {
+      "question": "If the construction of the property is as per 'approved map' from the respective authority?",
+      "value": "Yes",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "ApplicantIsNRI": {
+      "question": "If applicant or any of the co-applicants is NRI?",
+      "value": "Yes",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "propertyType": {
+      "question": "Please indicate the type of ownership for the property?",
+      "value": "Lease Hold",
+      "options": ["Lease Hold", "Free Hold"]
+    },
+    "purchaseType": {
+      "question": "Please specify the nature of property purchase?",
+      "value": "Direct Sale",
+      "options": ["Direct Sale", "Resale"]
+    },
+    "constructionType": {
+      "question": "What type of construction is it?",
+      "value": "House",
+      "options": ["House", "Flat", "Floor"]
+    },
+    "unauthorizedPurchaseType": {
+      "question": "Please specify the nature of property purchase?",
+      "value": "Direct From Builder",
+      "options": ["Direct From Builder", "In Resale"]
+    },
+    "PropertyStage": {
+      "question": "Please specify the construction stage of the property?",
+      "value": "Under Construction",
+      "options": ["Under Construction", "Ready To Move"]
+    },
+    "ifPropertyRegistered": {
+      "question": "Please specify if the selected property is registered in the name of seller(s)?",
+      "value": "Yes",
+      "options": ["Yes", "No"]
+    },
+    "builderPaymentPending": {
+      "question": "If any demand from the builder is due?",
+      "value": "Yes",
+      "options": ["Yes", "No"]
+    },
+    "builderDemandDueAmount": {
+      "question": "What is the total amount outstanding according to the payment plan?",
+      "value": 0,
+      "options": []
+    },
+    "purchasedFrom": {
+      "question": "From where the property is being purchased?",
+      "value": "",
+      "options": [
+        "Builder",
+        "Authority"
+      ]
+    },
+    "ifSellerOnLoan": {
+      "question": "Please specify if the property is on loan?",
+      "value": "",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "ifSellerNri": {
+      "question": "If seller or any of the sellers is NRI?",
+      "value": "",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "selectSingleBank": {
+      "question": "Select the lender from where the seller's loan is running.",
+      "value": "hdfc",
+      "options": []
+    },
+    "approvedBankForSelectedByUser": {
+      "question": "Please select all the lenders from where the project is approved.",
+      "value": [],
+      "options": []
+    },
+    "tellUsApplying": {
+      "question": "Tell us who's applying",
+      "value": "",
+      "options": [
+        "Individual / Sole-Proprietor",
+        "Couple",
+        "Family",
+        "Company (Non-individual entity)"
+      ]
+    },
+    "typeOfCompany": {
+      "question": "What's company type?",
+      "value": "select company name",
+      "options": [
+        "select company name",
+        "One Person Company (OPC)",
+        "Partnership firm",
+        "Limited Liability Partnership (LLP)",
+        "Private Limited Company (Pvt. Ltd.)"
+      ]
+    },
+    "BasedOnITR": {
+      "question": "How would you like to assess your company’s loan eligibility?",
+      "value": "",
+      "options": [
+        "Based on 3 years of ITRs",
+        "Book my appointment"
+      ]
+    },
+    "ContinuityProof": {
+      "question": "Do all Directors/Partners have proof of business continuity for the past three years in their roles as director, partner, or proprietor individually?",
+      "value": "",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "changeInApplicantsMsg": {
+      "question": "Understand the rules for adding or removing co-applicants during balance transfer",
+      "value": false,
+      "options": [
+        true,
+        false
+      ]
+    },
+    "numberOfDirectorOrApplicant": {
+      "question": "How many family members are applying for the loan?",
+      "value": "",
+      "options": []
+    },
+    "sanctionAmount": {
+    "question": "What was the sanction amount when you took the loan from your existing bank?",
+    "value": "",
+    "inputType": ""
+    },
+    "principalOutstanding": {
+    "question": "What is the outstanding principal of the current home loan, as on today?",
+        "value": "",
+    "inputType": ""
+    },
+    "existingInterestRate": {
+    "question": "What's the current interest rate with the existing lender?",
+    "value": "",
+    "inputType": ""
+    },
+    "remainingTenure": {
+    "question": "What's the remaining tenure to close the loan at the existing lender? (in months)",
+        "value": "",
+    "inputType": ""
+    },
+    "showResultOfBtWithTopUp": {
+    "question": "Since we’re not currently partnered with your selected bank, would you like to see Top-Up offers (with Balance Transfer) from banks we work with?",
+    "value":"",
+    "options": ["Yes", "No"]
+    },
+    "includedCurrentEMIsAmount": {
+    "question": "What's the EMI of the currently running home loan?",
+        "value": "",
+    "inputType": ""
+    },
+    "insuranceDetailsOptions": {
+    "question": "Have you taken any home loan insurance?",
+    "value": "",
+    "options": ["Yes", "No"]
+    },
+    "insuranceLoanAmount": {
+    "question": "What's the outstanding insurance amount?",
+        "value": "",
+    "inputType": ""
+    },
+    "sanctionAgreement": {
+    "question": "I understand, please proceed.",
+    "value": false,
+    "options": [true, false]
+    },
+    "sanctionType": {
+    "question": "How would you like us to suggest you maximum sanctioned amount?",
+    "value": "",
+    "options": ["Based On Eligibility", "Based On Downpayment"]
+    },
+    "deposit": {
+    "question": "How much downpayment you can make?",
+    "value": "",
+    "options": []
+    },
+    "withPersonalLoan": {
+    "question": "Would you like to have suggestions with personal loan which can bridge the gap of required downpayment?",
+    "value": "",
+    "options": ["Yes", "No"]
+    },
+    "propCost": {
+      "question": "What would you estimate the current value of your property?",
+      "value": null,
+      "options": []
+    },
+    "mortgageYear": {
+      "question": "What loan term would you prefer with the new lender?",
+      "value": 5,
+      "options": []
+    },
+    "topupRequired": {
+      "question": "Do you want any Top-up loan with balance transfer?",
+      "value": null,
+      "options": ["Yes", "No"]
+    },
+    "topUpAmount": {
+      "question": "Please specify the required Top-up amount?",
+      "value": null,
+      "options": []
+    },
+    "topUpTenure": {
+      "question": "How long would you like your Top-up loan term to be?",
+      "value": null,
+      "options": []
+    },
+    "iagree": {
+      "question": "I understand",
+      "value": false,
+      "options": [true, false]
+    },
+    "demandPendingAmount": {
+      "question": "What is the total amount pending towards the builder?",
+      "value": null,
+      "options": []
+    },
+    "differentATSandPV": {
+      "question": "Does the Agreement to Sell (ATS) value differ from the Property Value (PV)?",
+      "value": null,
+      "options": ["Yes", "No"]
+    },
+     "ATSReady": {
+      "question": "Is the Agreement to Sell (ATS) ready?",
+      "value": null,
+      "options": ["Yes", "No"]
+    },
+    "ATSvalue": {
+      "question": "Do you want a suggestion for the ATS value?",
+      "value": null,
+      "options": ["Suggestion Required", "By Myself"]
+    },
+    "agreementSellValue": {
+      "question": "What is the ATS property value?",
+      "value": null,
+      "options": []
+    },
+    "depositAsPerATS": {
+      "question": "What is the downpayment amount of ATS?",
+      "value": null,
+      "options": []
+    },
+    "sellerAllotmentValue": {
+      "question": "What is the allotment value?",
+      "value": null,
+      "options": []
+    },
+    "dealValue": {
+      "question": "What is the deal value?",
+      "value": null,
+      "options": []
+    },
+    "PLConfirmationForDP": {
+      "question": "I confirm taking a personal loan to cover the downpayment shortfall",
+      "value": false,
+      "options": [true, false]
+    },
+    "ChangeTheDeposit": {
+      "question": "I agree to adjust the deposit to meet the required downpayment",
+      "value": false,
+      "options": [true, false]
+    }
+  
+  },
+  "allApplicantDetails":{
+        "title": {
+        "question": "What is your title?",
+        "value":"Mr.",
+        "options":  ["Mr.", "Mrs.", "Miss"]
+        },
+        "fullNameOfApplicant":{
+            "value":"mk",
+            "inputType":""
+        },
+        "existingRoleOfPerson":{
+            "question": "Please specify the reason for this person's involvement in the loan?",
+            "value":"For loan repayment only",
+            "options":[ "For loan repayment only","Loan repayment and having name on the property papers","Having name on the property papers"]
+        },
+        "EmploymentType":{
+            "value":"",
+            "question": "What's your employment status?",
+            "options":["Employed(Government)","Employed(Private)","Self-employed(Professional)","Self-employed(Businessman)",
+                "Self-employed(Others)",
+                "Unemployed",
+                "Pensioner",
+                "Home-maker" ]
+        },
+        "PFdeducted":{
+            "value":"",
+            "question":"If the Provident Fund (PF) is being deducted from salary?(Optional)",
+            "options":["Yes", "No"]
+        },
+        "selectedAge":{
+            "question":"What is your current age?",
+            "value":"",
+            "inputType":""
+        },
+        "RelationWithPrimary":{
+            "value":"",
+            "question":"Please choose the relationship with Primary Applicant",
+            "options":["Primary Applicant", "Spouse",
+                "Father",
+                "Mother",
+                "Brother",
+                "Sister",
+                "Son",
+                "Daughter",
+                "Other, in blood relation",
+                "Other, not in blood relation"]
+        },
+        "incomeTaxAvailableThreeFinancialYear":{
+            "value":"",
+            "options":["Yes","No"]
+        },
+        "netProfitArray": {
+            "question": "What is the Net profit ?",
+            "value": [],
+            "options": []
+        },
+        "depreciationArray": {
+            "question": "Depreciation added back to the net profit ?",
+            "value": [],
+            "options": []
+        },
+        "grossReceiptsArray": {
+            "question": "What is the gross receipts ?",
+            "value": [],
+            "options": []
+        },
+        "netProfit": {
+            "question": "What is the net profit ?",
+            "value": [],
+            "options": []
+        },
+        "profitArray": {
+            "question": "What is the net profit for FY {year}?",
+            "value": [],
+            "options": []
+            },
+        "monthlyOtherIncome": {
+        "question": "Any additional monthly income?",
+        "value": null,
+        "options": []
+        },
+        "monthlyIncome": {
+            "question": "What is the average monthly income for the company?",
+            "value": null,
+            "options": []
+        },
+        "totalEMIs": {
+            "question": "What is the total amount of EMIs paid monthly by {applicant name}?",
+            "value": null,
+            "options": []
+        },
+        "creditScore": {
+            "question": "What is your credit score?",
+            "value": "0",
+            "options": ["No CIBIL", "650-699", "700-729", "730-749", "750-779", "780-799", "more than 800"]
+        },
+        "ODRunning": {
+            "question": "Do you have an OD facility running currently?",
+            "value": null,
+            "options": ["Yes", "No"]
+        },
+        "ODfacilityBank": {
+            "question": "Which lender has provided your OD facility?",
+            "value": "Select bank name",
+            "options": ["Select bank name", "...Banks"]
+        },
+        "OdTenure": {
+            "question": "What is the tenure of your OD facility (inMonths)?",
+            "value": null,
+            "options": []
+        },
+        "ODROI": {
+            "question": "What is the rate of interest for your OD facility?",
+            "value": null,
+            "options": []
+        },
+        "ODLimit": {
+            "question": "What is your OD limit?",
+            "value": "",
+            "inputType": ""
+        },
+        "CreditCardLimit": {
+            "question": "What is the total credit card limit for {applicant name}?",
+            "value": null,
+            "options": []
+        },
+        "CreditCardUtilization": {
+            "question": "What is the outstanding balance of your credit cards?",
+            "value": null,
+            "options": []
+        }
+        
+    }
+   
+}

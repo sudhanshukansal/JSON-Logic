@@ -1,0 +1,622 @@
+<script>
+  import NewPageLayout from "$lib/components/NewPageLayout.svelte";
+  import ThreeColumWithLeftHeading from "$lib/components/ThreeColumWithLeftHeading.svelte";
+  import TwoColumnWithLeftHeading from "$lib/components/TwoColumnWithLeftHeading.svelte";
+  import HelpList from "$lib/components/HelpList.svelte";
+  import ThingsYouShould from "$lib/components/ThingsYouShould.svelte";
+  import ButtonBanner from "$lib/components/ButtonBanner.svelte";
+  import Button from "$lib/components/Button.svelte";
+  import TwoColumnWithImage from "$lib/components/TwoColumnWithImage.svelte";
+  import Anchor from "$lib/components/Anchor.svelte";
+  import PaymentTable from "$lib/components/PaymentTable.svelte";
+  import TableModel from "$lib/components/TableModel.svelte";
+  import Seo from "$lib/components/Seo.svelte";
+
+  // let showModalGovScheme = false;
+  // let dialogBox;
+  // let showModalFixedIncome = false;
+  // let showModalMarketOptions = false;
+  // let showModalPensionAnnuities = false;
+
+  // function closeModal() {
+  //   showModalGovScheme = false;
+  //   enableScroll();
+  // }
+
+  let modals = {
+    showModalGovScheme: false,
+    showModalFixedIncome: false,
+    showModalMarketOptions: false,
+    showModalPensionAnnuities: false,
+  };
+
+  let dialogBox;
+
+  // Generic function to close any modal
+  function closeModal(modalName) {
+    if (modals.hasOwnProperty(modalName)) {
+      modals[modalName] = false;
+      enableScroll();
+    }
+  }
+
+  function enableScroll() {
+    document.documentElement.style.overflow = "";
+    document.body.style.overflow = "";
+  }
+
+  let governmentSchemesTableData = [
+    {
+      columnName: [
+        `Investment Option`,
+        "Security",
+        "Returns",
+        "Payouts",
+        "Lock-in Period",
+        "Tax Benefits",
+        "Best For?",
+      ],
+      rowData: [
+        {
+          "Senior Citizens’ Savings Scheme (SCSS)": [
+            "Government-backed",
+            "High-interest (~8.2%)",
+            "Quarterly",
+            "5 years (extendable to 8)",
+            "Eligible under Section 80C",
+            "Retirees needing secure, high-yield savings",
+          ],
+        },
+        {
+          "Post Office Monthly Income Scheme (POMIS)": [
+            "Government-backed",
+            "Fixed monthly income (~7.4% p.a.)",
+            "Monthly",
+            "5 years",
+            "No tax benefits",
+            "Fixed, reliable monthly income",
+          ],
+        },
+        {
+          "RBI Floating Rate Savings Bonds": [
+            "Government-backed",
+            "Inflation-linked (~8.05%)",
+            "Half-yearly",
+            "7 years",
+            "Not eligible for Section 80C",
+            "Inflation-linked guaranteed income",
+          ],
+        },
+        {
+          "National Pension System (NPS)": [
+            "Government-backed",
+            "Market-linked (~10-12%)",
+            "Monthly annuity after retirement",
+            "Till 60 years (partial withdrawal allowed)",
+            "Eligible under Section 80C & 80CCD",
+            "Long-term retirement corpus with tax benefits",
+          ],
+        },
+      ],
+    },
+  ];
+
+  let fixedIncomeTableData = [
+    {
+      columnName: [
+        "Investment Option",
+        "Security",
+        "Returns",
+        "Payouts",
+        "Lock-in Period",
+        "Tax Benefits",
+        "Best For?",
+      ],
+      rowData: [
+        {
+          "Bank Fixed Deposits (FDs)": [
+            "Bank-backed, risk-free",
+            "Fixed (6.5%-7.5%)",
+            "Flexible (Monthly, Quarterly, Yearly)",
+            "1-10 years",
+            "₹50K tax-free interest (80TTB for seniors)",
+            "Retirees looking for safe & predictable returns",
+          ],
+        },
+        {
+          "FD Laddering Strategy": [
+            "Secure across multiple deposits",
+            "Varies based on tenure, balances risk & returns",
+            "Payouts depend on deposit maturity schedule",
+            "Varies based on laddering structure",
+            "Tax-efficient interest distribution",
+            "Investors maximizing liquidity & interest rates",
+          ],
+        },
+        {
+          "Safe Fixed-Income Options": [
+            "Low-risk, stable investments",
+            "Fixed & stable returns",
+            "Regular and flexible withdrawals",
+            "Depends on investment type",
+            "Depends on scheme & investment type",
+            "Those seeking stable income with flexibility",
+          ],
+        },
+      ],
+    },
+  ];
+
+  let marketOptionsTableData = [
+    {
+      columnName: [
+        "Investment Option",
+        "Security",
+        "Returns",
+        "Payouts",
+        "Lock-in Period",
+        "Tax Benefits",
+        "Best For?",
+      ],
+      rowData: [
+        {
+          "Systematic Withdrawal Plan (SWP)": [
+            "Market-linked, moderate risk",
+            "6%-8% (depends on debt fund performance)",
+            "Regular withdrawals (monthly, quarterly, etc.)",
+            "No fixed lock-in, but exit load may apply",
+            "Tax-efficient withdrawals with LTCG benefits",
+            "Retirees needing regular withdrawals with tax benefits",
+          ],
+        },
+        {
+          "Dividend Stocks & REITs": [
+            "Stock market & real estate-linked",
+            "Dividend income + capital growth",
+            "Dividend payouts (monthly, quarterly, annually)",
+            "No fixed lock-in, but long-term holding recommended",
+            "Dividend income is taxable",
+            "Passive income seekers through dividends & real estate",
+          ],
+        },
+        {
+          "Index Funds for Retirement Growth": [
+            "Market-based, diversified investments",
+            "Long-term market-linked (~10%-12%)",
+            "Capital appreciation; no fixed payouts",
+            "No lock-in, ideal for long-term investment",
+            "Lower long-term capital gains tax",
+            "Long-term investors looking for capital appreciation",
+          ],
+        },
+      ],
+    },
+  ];
+
+  let annuityTableData = [
+    {
+      columnName: [
+        "Investment Option",
+        "Security",
+        "Returns",
+        "Payouts",
+        "Lock-in Period",
+        "Tax Benefits",
+        "Best For?",
+      ],
+      rowData: [
+        {
+          "Annuity Plans": [
+            "Guaranteed lifelong income",
+            "Fixed returns (~6%-7%)",
+            "Monthly/Yearly",
+            "Locked after investment",
+            "Taxable pension income",
+            "Retirees seeking a fixed pension for life",
+          ],
+        },
+        {
+          "Immediate & Deferred Annuities": [
+            "Secure, insurance-backed",
+            "Fixed payouts based on annuity type",
+            "Immediate or deferred payments",
+            "Locked after investment",
+            "Taxable pension income",
+            "Retirees choosing between immediate or future payouts",
+          ],
+        },
+      ],
+    },
+  ];
+</script>
+
+<Seo
+  type="WebPage"
+  title="Smart Income Strategies for a Safe Retirement"
+  image="/images/secure-retirement-blog.jpg"
+  description="Discover low-risk, high-security retirement income plans like SCSS, NPS, annuities, FDs, SWPs & more. Plan wisely for peace of mind."
+  keywords="Retirement income strategies, Safe investments for retirees, Senior Citizen Savings Scheme, Post Office Monthly Income Scheme, RBI Floating Rate Bonds, Best annuity plans India, Low-risk investment for seniors, Retirement income planning India, NPS for retirees, SWP for retirement income, Best retirement schemes India, Fixed deposit laddering, Guaranteed pension options, Passive income after retirement, Secure investments for senior citizens"
+/>
+
+<section class=" mx-auto w-full">
+  <NewPageLayout
+    pageData={{
+      coverImage: "/images/secure-retirement-blog.jpg",
+      coverAlt: "hero-cover",
+      heading: "Smart Income Strategies for a Secure Retirement",
+      para: `Retirement should be about peace of mind, not financial stress. The right investment mix ensures steady income, safety, and liquidity. Here’s a breakdown of the best low-risk, income-generating options tailored for retirees.`,
+    }}
+  >
+    <div id="safe-schemes" data-section="safe-schemes">
+      <TwoColumnWithLeftHeading
+        contents={{
+          heading: "Safe Government Schemes",
+          list: [
+            {
+              heading: `<span class="font-FourthHead">Senior Citizens’ Savings Scheme (SCSS) :</span>`,
+              desc: `<span>High-interest, quarterly payouts with government-backed security, and tax benefits under Section 80C ... <a href='secureRetirement/govSchemes/scss' class='underline text-sm decoration-btnBg inline underline-offset-4'>Read more</a></span>`,
+            },
+            {
+              heading: `<span class="font-FourthHead">Post Office Monthly Income Scheme (POMIS) :</span>`,
+              desc: `<span>Reliable monthly income with zero market risk, Lock-in period of 5 years, No tax benefits, and interest is taxable ... <a href='secureRetirement/govSchemes/pomis' class='underline text-sm decoration-btnBg inline underline-offset-4'>Read more</a></span>`,
+            },
+            {
+              heading: `<span class="font-FourthHead">RBI Floating Rate Savings Bonds :</span>`,
+              desc: `<span>Inflation-linked returns, with half-yearly payouts, Tenure of 7 years, Govt-backed, No investment cap, Interest is taxable and not eligible for Section 80C benefits ... <a href='secureRetirement/govSchemes/rbi-floating' class='underline text-sm decoration-btnBg inline underline-offset-4'>Read more</a></span>`,
+            },
+            {
+              heading: `<span class="font-FourthHead">National Pension System (NPS) :</span>`,
+              desc: `<span>Build a strong retirement corpus with NPS, a government-backed pension scheme offering tax benefits and flexible investment options ... <a href='secureRetirement/govSchemes/nps' class='underline text-sm decoration-btnBg inline underline-offset-4'>Read more</a></span>`,
+            },
+          ],
+          listBtn: {
+            btnName: "Compare Plans",
+            btnColor: "#ffcc00",
+            btnBorder: "#4F4C4D",
+            btnClick: () => {
+              modals.showModalGovScheme = true;
+            },
+          },
+        }}
+      />
+
+      {#if modals.showModalGovScheme}
+        <TableModel
+          bind:showModal={modals.showModalGovScheme}
+          bind:dialog={dialogBox}
+        >
+          <div class="relative">
+            <div
+              class="sticky top-0 flex justify-between items-center bg-black text-white"
+            >
+              <div class="w-full">
+                <p class="font-ThirdHead text-subParaFont text-center py-5">
+                  Safe Government Schemes
+                </p>
+              </div>
+              <button
+                class="w-fit bg-btnBg text-white px-4 py-5"
+                on:click={() => {
+                  closeModal("showModalGovScheme");
+                }}
+              >
+                <i class="fa-solid fa-xmark" style="color: #000000;"></i>
+              </button>
+            </div>
+            <div class="">
+              {#each governmentSchemesTableData as tableData}
+                <PaymentTable {tableData} />
+              {/each}
+            </div>
+          </div>
+        </TableModel>
+      {/if}
+    </div>
+
+    <div id="fixed-income" data-section="fixed-income">
+      <TwoColumnWithLeftHeading
+        contents={{
+          heading: "Fixed Deposits & Flexibility",
+          list: [
+            {
+              heading: `<span class="font-FourthHead">Bank Fixed Deposits (FDs) :</span>`,
+              desc: `<span>Secure and predictable returns with flexible payout options tailored for retirees ... <a href='secureRetirement/fixDeposit/fd' class='underline text-sm decoration-btnBg inline underline-offset-4'>Read more</a> </span>`,
+            },
+            {
+              heading: `<span class="font-FourthHead">FD Laddering Strategy :</span>`,
+              desc: `<span>Maximize liquidity and returns by spreading deposits across different tenures ... <a href='secureRetirement/fixDeposit/fd-ladering' class='underline text-sm decoration-btnBg inline underline-offset-4'>Read more</a>  </span>`,
+            },
+            {
+              heading: `<span class="font-FourthHead">Safe Fixed-Income Options :</span>`,
+              desc: `<span>Explore the best fixed-income solutions to secure your financial future with safety and stability ... <a href='secureRetirement/fixDeposit/fix-income' class='underline text-sm decoration-btnBg inline underline-offset-4'>Read more</a> </span>`,
+            },
+          ],
+
+          listBtn: {
+            btnName: "Compare Plans",
+            btnColor: "#ffcc00",
+            btnBorder: "#4F4C4D",
+            btnClick: () => {
+              modals.showModalFixedIncome = true;
+            },
+          },
+        }}
+      />
+
+      {#if modals.showModalFixedIncome}
+        <TableModel
+          bind:showModal={modals.showModalFixedIncome}
+          bind:dialog={dialogBox}
+        >
+          <div class="relative">
+            <div
+              class="sticky top-0 flex justify-between items-center bg-black text-white"
+            >
+              <div class="w-full">
+                <p class="font-ThirdHead text-subParaFont text-center py-5">
+                  Fixed Deposits & Flexibility
+                </p>
+              </div>
+              <button
+                class="w-fit bg-btnBg text-white px-4 py-5"
+                on:click={() => {
+                  closeModal("showModalFixedIncome");
+                }}
+              >
+                <i class="fa-solid fa-xmark" style="color: #000000;"></i>
+              </button>
+            </div>
+            <div class="">
+              {#each fixedIncomeTableData as tableData}
+                <PaymentTable {tableData} />
+              {/each}
+            </div>
+          </div>
+        </TableModel>
+      {/if}
+    </div>
+
+    <div id="market-options" data-section="market-options">
+      <TwoColumnWithLeftHeading
+        contents={{
+          heading: "Low-Risk Market Options",
+          list: [
+            {
+              heading: `<span class="font-FourthHead">Systematic Withdrawal Plan (SWP) :</span>`,
+              desc: `<span>Withdraw a fixed amount regularly while your capital continues to grow with lower tax impact ... <a href='secureRetirement/lowRisk/swp' class='underline text-sm decoration-btnBg inline underline-offset-4'>Read more</a>  </span>`,
+            },
+            {
+              heading: `<span class="font-FourthHead">Dividend Stocks & REITs :</span>`,
+              desc: `<span>Generate passive income through dividend-paying stocks and real estate investments ... <a href='secureRetirement/lowRisk/stocks' class='underline text-sm decoration-btnBg inline underline-offset-4'>Read more</a> </span>`,
+            },
+            {
+              heading: `<span class="font-FourthHead">Index Funds for Retirement Growth :</span>`,
+              desc: `<span>Grow your retirement savings with low-cost, passive investment in Index Funds, offering long-term market-linked returns with minimal risk ... <a href='secureRetirement/lowRisk/index-funds' class='underline text-sm decoration-btnBg inline underline-offset-4'>Read more</a></span>`,
+            },
+          ],
+          listBtn: {
+            btnName: "Compare Plans",
+            btnColor: "#ffcc00",
+            btnBorder: "#4F4C4D",
+            btnClick: () => {
+              modals.showModalMarketOptions = true;
+            },
+          },
+        }}
+      />
+
+      {#if modals.showModalMarketOptions}
+        <TableModel
+          bind:showModal={modals.showModalMarketOptions}
+          bind:dialog={dialogBox}
+        >
+          <div class="relative">
+            <div
+              class="sticky top-0 flex justify-between items-center bg-black text-white"
+            >
+              <div class="w-full">
+                <p class="font-ThirdHead text-subParaFont text-center py-5">
+                  Low-Risk Market Options
+                </p>
+              </div>
+              <button
+                class="w-fit bg-btnBg text-white px-4 py-5"
+                on:click={() => {
+                  closeModal("showModalMarketOptions");
+                }}
+              >
+                <i class="fa-solid fa-xmark" style="color: #000000;"></i>
+              </button>
+            </div>
+            <div class="">
+              {#each marketOptionsTableData as tableData}
+                <PaymentTable {tableData} />
+              {/each}
+            </div>
+          </div>
+        </TableModel>
+      {/if}
+    </div>
+
+    <div id="pension-annuities" data-section="pension-annuities">
+      <TwoColumnWithLeftHeading
+        contents={{
+          heading: "Pension & Annuities",
+          list: [
+            {
+              heading: `<span class="font-FourthHead">Annuity Plans :</span>`,
+              desc: `<span>One-time investment providing guaranteed lifelong income, ensuring financial security ... <a href='secureRetirement/pension/annuity-plans' class='underline text-sm decoration-btnBg inline underline-offset-4'>Read more</a></span>`,
+            },
+            {
+              heading: `<span class="font-FourthHead">Immediate & Deferred Annuities :</span>`,
+              desc: `<span>Choose between immediate or delayed payouts based on your retirement needs ... <a href='secureRetirement/pension/immediate-annuities' class='underline text-sm decoration-btnBg inline underline-offset-4'>Read more</a></span>`,
+            },
+          ],
+          listBtn: {
+            btnName: "Compare Plans",
+            btnColor: "#ffcc00",
+            btnBorder: "#4F4C4D",
+            listBtnLink: "",
+            btnClick: () => {
+              modals.showModalPensionAnnuities = true;
+            },
+          },
+        }}
+      />
+
+      {#if modals.showModalPensionAnnuities}
+        <TableModel
+          bind:showModal={modals.showModalPensionAnnuities}
+          bind:dialog={dialogBox}
+        >
+          <div class="relative">
+            <div
+              class="sticky top-0 flex justify-between items-center bg-black text-white"
+            >
+              <div class="w-full">
+                <p class="font-ThirdHead text-subParaFont text-center py-5">
+                  Pension & Annuities
+                </p>
+              </div>
+              <button
+                class="w-fit bg-btnBg text-white px-4 py-5"
+                on:click={() => {
+                  closeModal("showModalPensionAnnuities");
+                }}
+              >
+                <i class="fa-solid fa-xmark" style="color: #000000;"></i>
+              </button>
+            </div>
+            {#each annuityTableData as tableData}
+              <PaymentTable {tableData} />
+            {/each}
+          </div>
+        </TableModel>
+      {/if}
+    </div>
+    <div>
+      <ButtonBanner
+        contents={{
+          heading: `Want a secure retirement? <span class="underline decoration-btnBg underline-offset-4"> Explore safe options now!</span>`,
+          btnName: "Get help",
+          BtnBorder: `#4F4C4D`,
+          btnColor: "#ffcc00",
+          btnLink: "",
+        }}
+      />
+    </div>
+
+    <div>
+      <TwoColumnWithImage
+        contents={{
+          cardImage: "/images/home-scheme.jpg",
+          cardAltName: "retirement-planning",
+          cardHeading: "How much retirement income do you need?",
+          reverse: true,
+        }}
+      >
+        <p class="font-Paragraph text-minParaFont">
+          Get an estimate of how much income you’ll need to sustain your
+          retirement comfortably.
+        </p>
+        <Anchor
+          link="/money-map/how-long-will-your-savings-support-you"
+          linkName="Use Calculator"
+        />
+      </TwoColumnWithImage>
+    </div>
+
+    <ThreeColumWithLeftHeading
+      contents={{
+        heading: "Smart Income Strategies for a Secure Retirement",
+        cardData: [
+          {
+            title: "Guaranteed Income with Government-Backed Schemes",
+            para: "Ensure financial security with options like SCSS, POMIS, and RBI Floating Rate Bonds that offer stable returns and government-backed safety.",
+            btnName: "Explore Options",
+            btnLink: "",
+            btnColor: "#ffcc00",
+          },
+          {
+            title: "Plan Your Retirement Income Strategy",
+            para: "Book a consultation with our financial expert to structure a retirement income plan that balances safety, flexibility and return.",
+            btnName: "Book an Appointment",
+            btnLink: "/appointment",
+          },
+        ],
+      }}
+    />
+
+    <TwoColumnWithImage
+      contents={{
+        cardImage: "/images/message.jpg",
+        cardAltName: "housing-figure",
+        cardHeading: "Message us 24/7",
+        reverse: true,
+      }}
+    >
+      <p class="font-Paragraph text-minParaFont">
+        Get instant help from the Digital DSA app or connect with a specialist
+        who can message you back. You’ll need Digital DSA app notifications
+        turned on so you know when you’ve received a reply.
+      </p>
+      <Button link="/contact" btnBorder="#4F4C4D" btnName="Message us" />
+    </TwoColumnWithImage>
+
+    <div slot="secondary">
+      <HelpList
+        contents={{
+          heading: `We're here to help`,
+          xlGridCol: 4,
+          borderBottom: false,
+          cards: [
+            {
+              heading: "Know your borrowing power",
+              para: "Book instantly to speak to a home loan specialist at a time that suits you",
+              icon: "/icons/calc.svg",
+              altName: "icons-calc",
+              url: "/calculators/emi-calculator",
+            },
+            {
+              heading: "Check loan offers",
+              para: "In as little as 10 minutes and tailored exactly as per your financial profile.",
+              icon: "/icons/manageLoan2.svg",
+              altName: "Alert Icon",
+              url: "/get-started/how-can-we-help",
+            },
+            {
+              heading: "Contact us",
+              para: "Fast-track your call and connect with a specialist in the DigitalDSA.",
+              icon: "/icons/contact.svg",
+              altName: "Alert Icon",
+              url: "/contact",
+            },
+            {
+              heading: "Message us",
+              para: `Get instant help from our online assistants  or chat to a specialist.`,
+              icon: "/icons/msg.svg",
+              altName: "Alert Icon",
+              url: "/contact",
+            },
+          ],
+        }}
+      />
+
+      <ThingsYouShould
+        thinkKnow={{
+          heading: `Things you should know`,
+          paraGraph: [
+            ` Investment products are subject to market risks. Read all
+            scheme-related documents carefully before investing.`,
+            ` Returns are not guaranteed and can vary based on market conditions.`,
+            `Interest rates mentioned are indicative and subject to change by
+            respective institutions.`,
+            ` Tax implications vary based on individual financial situations.
+            Consult a tax advisor before investing.`,
+          ],
+        }}
+        disc="list-decimal"
+      />
+    </div>
+  </NewPageLayout>
+</section>

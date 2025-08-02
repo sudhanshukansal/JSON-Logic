@@ -1,0 +1,58 @@
+{
+  "siteOverview": "Digital DSA is a platform that helps users compare loan offers from over 100+ lenders. It does not provide loans directly but connects users to financial institutions.",
+
+  "heroSection": "Compare Loans & Get the Best Interest Rates. Smart Financing for Every Dream — Find Yours Today!",
+
+  "services": [
+    "New Loan",
+    "Balance Transfer",
+    "Balance Transfer with Top-Up",
+    "Loan Against Property"
+  ],
+
+  "support": [
+    "Submit Your Inquiries with Ease",
+    "Discover Collaboration Opportunities",
+    "Access Dedicated Customer Support"
+  ],
+
+  "thingsYouShouldKnow": [
+    "We connect users with lenders; we do not issue loans.",
+    "Loan eligibility and approval is determined by each lender.",
+    "Rates, fees, and terms may vary and change periodically.",
+    "Always review terms before making a financial decision.",
+    "Digital DSA is operated by E YANTRIK, a proprietorship company."
+  ],
+
+  "faq": [
+    {
+      "question": "What does Digital DSA do?",
+      "answer": "It compares loans across multiple banks and NBFCs to help users find the best rates."
+    },
+    {
+      "question": "Is Digital DSA a bank?",
+      "answer": "No, it's a platform that connects users with banks but doesn’t provide loans itself."
+    },
+    {
+      "question": "How many lenders are on the platform?",
+      "answer": "Over 100 financial institutions are partnered with Digital DSA."
+    },
+    {
+      "question": "What types of loans are supported?",
+      "answer": "Home Loans, Personal Loans, Business Loans, LAP (Loan Against Property), and balance transfers."
+    }
+  ],
+
+  "quizCallToAction": {
+    "title": "Loan Readiness Quiz",
+    "benefits": [
+      "Just 10 questions (~5 minutes)",
+      "Adaptive to your knowledge level",
+      "Compare your score with others"
+    ]
+  },
+
+  "ownershipNotice": "Digital DSA is fully owned and operated by E YANTRIK. © 2018–2025.",
+
+  "complianceDisclaimer": "Terms & conditions apply. Final decisions are made by partnered lenders."
+}
