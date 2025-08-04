@@ -1,0 +1,515 @@
+{
+  "formName": "Loan Application Form",
+  "formId": "loan_application_v1",
+  "pages": [
+    {
+      "pageId": "page_1_basic_info",
+      "pageTitle": "Basic Information",
+      "pageDescription": "Let's start with your basic details",
+      "questions": [
+        {
+          "id": "q1_loan_type",
+          "bindsTo": "loan.type",
+          "type": "radio",
+          "question": "What type of loan are you looking for?",
+          "description": "Select the loan type that best fits your requirements",
+          "options": [
+            {
+              "label": "Home Loan",
+              "value": "home_loan",
+              "flagKeys": ["isSecured", "requiresProperty", "requiresDownPayment"]
+            },
+            {
+              "label": "Personal Loan",
+              "value": "personal_loan",
+              "flagKeys": ["isUnsecured", "requiresIncome", "requiresCreditScore"]
+            },
+            {
+              "label": "Business Loan",
+              "value": "business_loan",
+              "flagKeys": ["isUnsecured", "requiresGST", "requiresITR", "requiresBusinessProof"]
+            },
+            {
+              "label": "Professional Loan",
+              "value": "professional_loan",
+              "flagKeys": ["isUnsecured", "requiresITR", "requiresCurrentAccount", "requiresProfessionalProof"]
+            },
+            {
+              "label": "Loan Against Property",
+              "value": "lap",
+              "flagKeys": ["isSecured", "requiresProperty", "requiresPropertyValuation"]
+            }
+          ],
+          "validation": {
+            "required": true,
+            "errorMessage": "Please select a loan type"
+          },
+          "uiGroup": "loan-selection",
+          "uiMeta": {
+            "icon": "fa-home",
+            "description": "Choose the loan type that best fits your needs"
+          }
+        },
+        {
+          "id": "q2_loan_amount",
+          "bindsTo": "loan.amount",
+          "type": "currency",
+          "question": "What is your desired loan amount?",
+          "description": "Enter the amount you want to borrow",
+          "validation": {
+            "required": true,
+            "min": 50000,
+            "max": 10000000,
+            "errorMessage": "Loan amount must be between ₹50,000 and ₹1,00,00,000"
+          },
+          "showWhen": {
+            "!=": [{"var": "loan.type"}, null]
+          },
+          "uiGroup": "financial-details",
+          "uiMeta": {
+            "inputPrefix": "₹",
+            "placeholder": "Enter amount",
+            "description": "Minimum ₹50,000, Maximum ₹1,00,00,000"
+          }
+        },
+        {
+          "id": "q3_applicant_name",
+          "bindsTo": "applicant.personal.name",
+          "type": "text",
+          "question": "What is your full name?",
+          "description": "Enter your name as it appears on official documents",
+          "validation": {
+            "required": true,
+            "minLength": 2,
+            "maxLength": 50,
+            "pattern": "^[a-zA-Z\\s]+$",
+            "errorMessage": "Please enter a valid name (letters and spaces only)"
+          },
+          "uiGroup": "personal-info",
+          "uiMeta": {
+            "placeholder": "Enter your full name",
+            "icon": "fa-user"
+          }
+        },
+        {
+          "id": "q4_applicant_age",
+          "bindsTo": "applicant.personal.age",
+          "type": "number",
+          "question": "What is your age?",
+          "description": "You must be between 21 and 65 years old",
+          "validation": {
+            "required": true,
+            "min": 21,
+            "max": 65,
+            "errorMessage": "Age must be between 21 and 65 years"
+          },
+          "uiGroup": "personal-info",
+          "uiMeta": {
+            "placeholder": "Enter your age",
+            "suffix": "years"
+          }
+        },
+        {
+          "id": "q5_applicant_email",
+          "bindsTo": "applicant.personal.email",
+          "type": "text",
+          "question": "What is your email address?",
+          "description": "We'll use this to send you loan updates",
+          "validation": {
+            "required": true,
+            "pattern": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+            "errorMessage": "Please enter a valid email address"
+          },
+          "uiGroup": "contact-info",
+          "uiMeta": {
+            "placeholder": "Enter your email address",
+            "icon": "fa-envelope"
+          }
+        }
+      ],
+      "navigation": {
+        "nextButton": {
+          "text": "Next",
+          "action": "navigate",
+          "target": "page_2_employment"
+        }
+      }
+    },
+    {
+      "pageId": "page_2_employment",
+      "pageTitle": "Employment & Financial Details",
+      "pageDescription": "Tell us about your employment and financial situation",
+      "questions": [
+        {
+          "id": "q6_employment_type",
+          "bindsTo": "applicant.employment.type",
+          "type": "radio",
+          "question": "What is your employment type?",
+          "description": "Select the option that best describes your employment",
+          "options": [
+            {
+              "label": "Salaried",
+              "value": "salaried",
+              "flagKeys": ["requiresPayslip", "requiresForm16", "requiresSalarySlip"]
+            },
+            {
+              "label": "Self-Employed",
+              "value": "self_employed",
+              "flagKeys": ["requiresITR", "requiresBusinessProof", "requiresBankStatement"]
+            },
+            {
+              "label": "Business Owner",
+              "value": "business_owner",
+              "flagKeys": ["requiresGST", "requiresITR", "requiresBusinessProof", "requiresCompanyDocuments"]
+            },
+            {
+              "label": "Professional",
+              "value": "professional",
+              "flagKeys": ["requiresITR", "requiresProfessionalProof", "requiresCurrentAccount"]
+            }
+          ],
+          "validation": {
+            "required": true,
+            "errorMessage": "Please select your employment type"
+          },
+          "uiGroup": "employment-info",
+          "uiMeta": {
+            "icon": "fa-briefcase"
+          }
+        },
+        {
+          "id": "q7_monthly_income",
+          "bindsTo": "applicant.employment.monthlyIncome",
+          "type": "currency",
+          "question": "What is your monthly income?",
+          "description": "Enter your net monthly income after deductions",
+          "validation": {
+            "required": true,
+            "min": 15000,
+            "errorMessage": "Minimum monthly income required is ₹15,000"
+          },
+          "showWhen": {
+            "!=": [{"var": "applicant.employment.type"}, null]
+          },
+          "uiGroup": "financial-details",
+          "uiMeta": {
+            "inputPrefix": "₹",
+            "placeholder": "Enter monthly income"
+          }
+        },
+        {
+          "id": "q8_company_name",
+          "bindsTo": "applicant.employment.companyName",
+          "type": "text",
+          "question": "What is your company/business name?",
+          "description": "Enter the name of your employer or business",
+          "validation": {
+            "required": true,
+            "minLength": 2,
+            "maxLength": 100,
+            "errorMessage": "Please enter a valid company name"
+          },
+          "showWhen": {
+            "!=": [{"var": "applicant.employment.type"}, null]
+          },
+          "uiGroup": "employment-info",
+          "uiMeta": {
+            "placeholder": "Enter company/business name",
+            "icon": "fa-building"
+          }
+        },
+        {
+          "id": "q9_work_experience",
+          "bindsTo": "applicant.employment.experience",
+          "type": "number",
+          "question": "How many years of work experience do you have?",
+          "description": "Include all relevant work experience",
+          "validation": {
+            "required": true,
+            "min": 1,
+            "max": 50,
+            "errorMessage": "Work experience must be between 1 and 50 years"
+          },
+          "showWhen": {
+            "!=": [{"var": "applicant.employment.type"}, null]
+          },
+          "uiGroup": "employment-info",
+          "uiMeta": {
+            "placeholder": "Enter years of experience",
+            "suffix": "years"
+          }
+        },
+        {
+          "id": "q10_credit_score",
+          "bindsTo": "applicant.financial.creditScore",
+          "type": "select",
+          "question": "What is your credit score range?",
+          "description": "This helps us determine your loan eligibility",
+          "options": [
+            {
+              "label": "No credit history",
+              "value": "no_history",
+              "flagKeys": ["requiresCoApplicant", "higherInterestRate"]
+            },
+            {
+              "label": "300-500 (Poor)",
+              "value": "poor",
+              "flagKeys": ["requiresCoApplicant", "higherInterestRate", "limitedOptions"]
+            },
+            {
+              "label": "500-650 (Fair)",
+              "value": "fair",
+              "flagKeys": ["standardRate", "moderateOptions"]
+            },
+            {
+              "label": "650-750 (Good)",
+              "value": "good",
+              "flagKeys": ["preferredRate", "goodOptions"]
+            },
+            {
+              "label": "750-850 (Very Good)",
+              "value": "very_good",
+              "flagKeys": ["bestRate", "allOptions"]
+            },
+            {
+              "label": "850-900 (Excellent)",
+              "value": "excellent",
+              "flagKeys": ["bestRate", "allOptions", "preferredCustomer"]
+            }
+          ],
+          "validation": {
+            "required": true,
+            "errorMessage": "Please select your credit score range"
+          },
+          "uiGroup": "financial-details",
+          "uiMeta": {
+            "icon": "fa-chart-line",
+            "description": "A higher credit score improves your loan terms"
+          }
+        }
+      ],
+      "navigation": {
+        "backButton": {
+          "text": "Back",
+          "action": "navigate",
+          "target": "page_1_basic_info"
+        },
+        "nextButton": {
+          "text": "Next",
+          "action": "navigate",
+          "target": "page_3_documents"
+        }
+      }
+    },
+    {
+      "pageId": "page_3_documents",
+      "pageTitle": "Documentation & Verification",
+      "pageDescription": "Help us verify your information with required documents",
+      "questions": [
+        {
+          "id": "q11_itr_available",
+          "bindsTo": "applicant.financial.itrAvailable",
+          "type": "radio",
+          "question": "Do you have ITR filed for the last 3 years?",
+          "description": "Income Tax Returns are required for business and professional loans",
+          "options": [
+            {
+              "label": "Yes, I have filed ITR for last 3 years",
+              "value": "yes",
+              "flagKeys": ["eligibleForBusinessLoan", "eligibleForProfessionalLoan", "betterTerms"]
+            },
+            {
+              "label": "No, I don't have ITR for last 3 years",
+              "value": "no",
+              "flagKeys": ["limitedOptions", "requiresAlternativeDocuments"]
+            }
+          ],
+          "validation": {
+            "required": true,
+            "errorMessage": "Please select whether you have ITR for last 3 years"
+          },
+          "showWhen": {
+            "in": [
+              {"var": "applicant.employment.type"},
+              ["self_employed", "business_owner", "professional"]
+            ]
+          },
+          "uiGroup": "documentation",
+          "uiMeta": {
+            "icon": "fa-file-alt",
+            "description": "ITR helps verify your income and business stability"
+          }
+        },
+        {
+          "id": "q12_current_account",
+          "bindsTo": "applicant.financial.hasCurrentAccount",
+          "type": "radio",
+          "question": "Do you have a current account with 3+ years history?",
+          "description": "Current account history is required for professional loans",
+          "options": [
+            {
+              "label": "Yes, I have current account with 3+ years history",
+              "value": "yes",
+              "flagKeys": ["eligibleForProfessionalLoan", "betterTerms", "fasterProcessing"]
+            },
+            {
+              "label": "No, I don't have current account with 3+ years history",
+              "value": "no",
+              "flagKeys": ["limitedOptions", "requiresAlternativeProof"]
+            }
+          ],
+          "validation": {
+            "required": true,
+            "errorMessage": "Please select whether you have current account with 3+ years history"
+          },
+          "showWhen": {
+            "and": [
+              {"==": [{"var": "applicant.employment.type"}, "professional"]},
+              {"==": [{"var": "applicant.financial.itrAvailable"}, "yes"]}
+            ]
+          },
+          "uiGroup": "documentation",
+          "uiMeta": {
+            "icon": "fa-university",
+            "description": "Current account history shows business stability"
+          }
+        },
+        {
+          "id": "q13_gst_number",
+          "bindsTo": "applicant.financial.gstNumber",
+          "type": "text",
+          "question": "What is your GST registration number?",
+          "description": "GST number is required for business loans",
+          "validation": {
+            "required": true,
+            "pattern": "^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}Z[0-9A-Z]{1}$",
+            "errorMessage": "Please enter a valid 15-digit GST number"
+          },
+          "showWhen": {
+            "and": [
+              {"==": [{"var": "applicant.employment.type"}, "business_owner"]},
+              {"==": [{"var": "applicant.financial.itrAvailable"}, "yes"]}
+            ]
+          },
+          "uiGroup": "documentation",
+          "uiMeta": {
+            "placeholder": "Enter 15-digit GST number",
+            "icon": "fa-receipt",
+            "description": "Format: 22AAAAA0000A1Z5"
+          }
+        },
+        {
+          "id": "q14_property_state",
+          "bindsTo": "property.location.state",
+          "type": "select",
+          "question": "In which state is your property located?",
+          "description": "Select the state where your property is located",
+          "options": [
+            {"label": "Maharashtra", "value": "maharashtra"},
+            {"label": "Delhi", "value": "delhi"},
+            {"label": "Karnataka", "value": "karnataka"},
+            {"label": "Tamil Nadu", "value": "tamil_nadu"},
+            {"label": "Gujarat", "value": "gujarat"},
+            {"label": "Telangana", "value": "telangana"},
+            {"label": "West Bengal", "value": "west_bengal"},
+            {"label": "Uttar Pradesh", "value": "uttar_pradesh"},
+            {"label": "Rajasthan", "value": "rajasthan"},
+            {"label": "Andhra Pradesh", "value": "andhra_pradesh"}
+          ],
+          "validation": {
+            "required": true,
+            "errorMessage": "Please select the property state"
+          },
+          "showWhen": {
+            "in": [
+              {"var": "loan.type"},
+              ["home_loan", "lap"]
+            ]
+          },
+          "uiGroup": "property-info",
+          "uiMeta": {
+            "icon": "fa-map-marker-alt",
+            "description": "Property location affects loan terms and eligibility"
+          }
+        },
+        {
+          "id": "q15_property_type",
+          "bindsTo": "property.type",
+          "type": "radio",
+          "question": "What type of property is this?",
+          "description": "Select the property type for your loan",
+          "options": [
+            {
+              "label": "Residential",
+              "value": "residential",
+              "flagKeys": ["standardRate", "easyApproval", "taxBenefits"]
+            },
+            {
+              "label": "Commercial",
+              "value": "commercial",
+              "flagKeys": ["higherRate", "stricterApproval", "businessUse"]
+            },
+            {
+              "label": "Plot/Land",
+              "value": "plot",
+              "flagKeys": ["constructionLoan", "higherDownPayment", "longerTenure"]
+            },
+            {
+              "label": "Under Construction",
+              "value": "under_construction",
+              "flagKeys": ["constructionLoan", "builderApproval", "stageWiseDisbursement"]
+            }
+          ],
+          "validation": {
+            "required": true,
+            "errorMessage": "Please select the property type"
+          },
+          "showWhen": {
+            "in": [
+              {"var": "loan.type"},
+              ["home_loan", "lap"]
+            ]
+          },
+          "uiGroup": "property-info",
+          "uiMeta": {
+            "icon": "fa-home",
+            "description": "Property type affects loan terms and documentation requirements"
+          }
+        }
+      ],
+      "navigation": {
+        "backButton": {
+          "text": "Back",
+          "action": "navigate",
+          "target": "page_2_employment"
+        },
+        "submitButton": {
+          "text": "Submit Application",
+          "action": "submit",
+          "target": "application_submit"
+        }
+      }
+    }
+  ],
+  "validation": {
+    "global": {
+      "required": ["loan.type", "loan.amount", "applicant.personal.name", "applicant.personal.age", "applicant.personal.email"],
+      "conditional": {
+        "applicant.employment.type": {
+          "required": true,
+          "showWhen": {"!=": [{"var": "loan.type"}, null]}
+        },
+        "applicant.employment.monthlyIncome": {
+          "required": true,
+          "showWhen": {"!=": [{"var": "applicant.employment.type"}, null]}
+        }
+      }
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "createdAt": "2024-01-01",
+    "author": "Loan Application System",
+    "description": "Comprehensive loan application form with nested data binding"
+  }
+}
